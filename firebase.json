@@ -40,6 +40,34 @@
         "destination": "/privacy.html"
       },
       {
+        "source": "/teams",
+        "destination": "/teams.html"
+      },
+      {
+        "source": "/science",
+        "destination": "/science.html"
+      },
+      {
+        "source": "/gallery",
+        "destination": "/gallery.html"
+      },
+      {
+        "source": "/contact",
+        "destination": "/contact.html"
+      },
+      {
+        "source": "/editions/students",
+        "destination": "/editions/students.html"
+      },
+      {
+        "source": "/editions/seekers",
+        "destination": "/editions/seekers.html"
+      },
+      {
+        "source": "/editions/patients",
+        "destination": "/editions/patients.html"
+      },
+      {
         "source": "**",
         "destination": "/index.html"
       }

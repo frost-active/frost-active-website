@@ -20,7 +20,14 @@ const routes = [
   '/shipping',
   '/refund',
   '/terms',
-  '/privacy'
+  '/privacy',
+  '/teams',
+  '/editions/students',
+  '/editions/seekers',
+  '/editions/patients',
+  '/science',
+  '/gallery',
+  '/contact'
 ];
 
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>

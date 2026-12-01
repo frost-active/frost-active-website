@@ -84,7 +84,7 @@ function App() {
             <Route path="/prelaunch" element={<StaticRedirect to="/prebook" />} />
             <Route path="/reserve" element={<StaticRedirect to="/prebook" />} />
             <Route path="/questions" element={<NoThanksPage />} />
-            {['/how', '/prebook', '/shipping', '/refund'].map((p) => (
+            {['/how', '/prebook', '/shipping', '/refund', '/teams', '/science', '/gallery', '/contact', '/editions/students', '/editions/seekers', '/editions/patients'].map((p) => (
               <Route key={p} path={p} element={<StaticRedirect to={p} />} />
             ))}
             <Route path="/waterintakecalculator" element={<WaterIntakeCalculator />} />
