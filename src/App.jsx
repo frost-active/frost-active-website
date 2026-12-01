@@ -4,7 +4,6 @@ import { useState } from 'react';
 import { BrowserRouter as Router, Route, Routes } from 'react-router-dom';
 import Layout from '@/components/layout/Layout';
 import HomePage from '@/pages/HomePage'; 
-import AboutPage from '@/pages/AboutPage'; 
 
 import LoginPage from '@/pages/LoginPage'; 
 import RegisterPage from '@/pages/RegisterPage'; 
@@ -20,7 +19,6 @@ import BlogsPage3 from '@/pages/BlogsPage3';
 import BlogsPage4 from '@/pages/BlogsPage4'; 
 import DJAngelPage from '@/pages/DJAngelPage';
 
-import CommunityPage from './pages/CommunityPage';
 import GetInTouch from './pages/GetInTouch';
 import ScrollToHash from './components/ScrollToHash';
 import Investor from './pages/Investor';
@@ -61,7 +59,6 @@ function App() {
       
         <Routes>
           <Route path="/" element={<HomePage />} />
-          <Route path="/about" element={<AboutPage />} />
          
           <Route path="/login" element={<LoginPage />} />
           <Route path="/register" element={<RegisterPage />} />
@@ -77,14 +74,13 @@ function App() {
            <Route path="/blog4" element={<BlogsPage4 />} />
             <Route path="/djangel" element={<DJAngelPage />} />
 
-            <Route path="/community" element={<CommunityPage />} />
             <Route path="/invest" element={<Investor />} />
             <Route path="/privacy" element={<StaticRedirect to="/privacy" />} />
             <Route path="/terms" element={<StaticRedirect to="/terms" />} />
             <Route path="/prelaunch" element={<StaticRedirect to="/prebook" />} />
             <Route path="/reserve" element={<StaticRedirect to="/prebook" />} />
             <Route path="/questions" element={<NoThanksPage />} />
-            {['/how', '/prebook', '/shipping', '/refund', '/teams', '/science', '/gallery', '/contact', '/editions/students', '/editions/seekers', '/editions/patients'].map((p) => (
+            {['/how', '/about', '/community', '/prebook', '/shipping', '/refund', '/teams', '/science', '/gallery', '/contact', '/editions/students', '/editions/seekers', '/editions/patients'].map((p) => (
               <Route key={p} path={p} element={<StaticRedirect to={p} />} />
             ))}
             <Route path="/waterintakecalculator" element={<WaterIntakeCalculator />} />

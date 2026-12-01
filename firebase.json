@@ -68,6 +68,14 @@
         "destination": "/editions/patients.html"
       },
       {
+        "source": "/about",
+        "destination": "/about.html"
+      },
+      {
+        "source": "/community",
+        "destination": "/community.html"
+      },
+      {
         "source": "**",
         "destination": "/index.html"
       }

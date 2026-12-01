@@ -13,7 +13,6 @@ const routes = [
   '/blogs2',
   '/blogs3',
   '/blogs4',
-  '/about',
   '/djangel',
   '/community',
   '/invest',
