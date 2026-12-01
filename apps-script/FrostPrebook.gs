@@ -14,7 +14,7 @@
  */
 var SHEET_NAME = 'Pre-bookings';
 var HEADERS = ['Received', 'Name', 'Email', 'Mobile', 'City', 'Edition', 'Quantity', 'Updates opt-in', 'Page', 'Status'];
-var NOTIFY_EMAIL = 'contact@frostactive.in'; // set to '' to turn off the new-booking email
+var NOTIFY_EMAIL = 'info@frostactive.com'; // set to '' to turn off the new-booking email
 
 function setup() {
   var ss = SpreadsheetApp.getActiveSpreadsheet();
