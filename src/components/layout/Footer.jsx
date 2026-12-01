@@ -173,7 +173,7 @@ const handleSubscribe = async (e) => {
               </li>
               <li className="flex items-center justify-center md:justify-start gap-2">
                 <img src="/images/phone.png" alt="Phone" className="h-4 w-4" />
-                <a href="tel:+017613892344">017613892344</a>
+                <a href="tel:+919535910144">+91 95359 10144</a>
               </li>
               <li className="flex items-center justify-center md:justify-start gap-2">
                 <img src="/images/location.png" alt="Location" className="h-5 w-5 h-5 w-5 relative sm:left-0 md:left-0 lg:left-0 left-12 sm:bottom-0 md:bottom-0 lg:bottom-0 bottom-2" />
