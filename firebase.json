@@ -76,6 +76,10 @@
         "destination": "/community.html"
       },
       {
+        "source": "/waterintakecalculator",
+        "destination": "/waterintakecalculator.html"
+      },
+      {
         "source": "**",
         "destination": "/index.html"
       }

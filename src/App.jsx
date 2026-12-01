@@ -35,7 +35,6 @@ import NoThanksPage from './pages/NoThanksPage';
 import EmailPopup from "./components/EmailPopup";
 import WhatsAppButton from './components/WhatsAppButton';
 
-import WaterIntakeCalculator from './pages/WaterCalculator';
 import QuizPage from './pages/QuizPage';
 import SessionsPage from './pages/SessionsPage';
 import PausetoPerformSessionPage from './pages/PausetoPerformSessionPage';
@@ -80,10 +79,9 @@ function App() {
             <Route path="/prelaunch" element={<StaticRedirect to="/prebook" />} />
             <Route path="/reserve" element={<StaticRedirect to="/prebook" />} />
             <Route path="/questions" element={<NoThanksPage />} />
-            {['/how', '/about', '/community', '/prebook', '/shipping', '/refund', '/teams', '/science', '/gallery', '/contact', '/editions/students', '/editions/seekers', '/editions/patients'].map((p) => (
+            {['/how', '/about', '/community', '/waterintakecalculator', '/prebook', '/shipping', '/refund', '/teams', '/science', '/gallery', '/contact', '/editions/students', '/editions/seekers', '/editions/patients'].map((p) => (
               <Route key={p} path={p} element={<StaticRedirect to={p} />} />
             ))}
-            <Route path="/waterintakecalculator" element={<WaterIntakeCalculator />} />
             <Route path="/sessions" element={<SessionsPage />} />
             <Route path="/sessions/pause-to-perform" element={<PausetoPerformSessionPage />} />
             {/* <Route path="/quiz" element={<QuizPage />}  /> */}

@@ -26,7 +26,8 @@ const routes = [
   '/editions/patients',
   '/science',
   '/gallery',
-  '/contact'
+  '/contact',
+  '/waterintakecalculator'
 ];
 
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
