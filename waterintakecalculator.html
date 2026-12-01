@@ -1,0 +1,842 @@
+<!DOCTYPE html>
+<!--
+  SITE_MAP (frostactive.com, clean URLs)
+  /  ·  /how (FROST Aura)  ·  /science  ·  /gallery  ·  /prebook  ·  /teams
+  /editions/students  ·  /editions/seekers  ·  /editions/patients  ·  /waterintakecalculator
+  /community  ·  /about  ·  /contact  ·  /privacy  ·  /terms  ·  /refund  ·  /shipping
+  App: https://habit.frostactive.com/ (separate host)
+-->
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Water Intake Calculator · How much water do you need? · FROST</title>
+<meta name="description" content="Find out how much water your body needs each day, based on your weight, activity, age, climate and the other drinks and food you have. Free, in under a minute.">
+<link rel="canonical" href="https://frostactive.com/waterintakecalculator">
+<meta name="theme-color" content="#060F16">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="FROST Active">
+<meta property="og:title" content="Water Intake Calculator · How much water do you need? · FROST">
+<meta property="og:description" content="Find out how much water your body needs each day, based on your weight, activity, age, climate and the other drinks and food you have. Free, in under a minute.">
+<meta property="og:url" content="https://frostactive.com/waterintakecalculator">
+<meta property="og:image" content="https://frostactive.com/images/og-aura-1200x630.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Water Intake Calculator · How much water do you need? · FROST">
+<meta name="twitter:description" content="Find out how much water your body needs each day, based on your weight, activity, age, climate and the other drinks and food you have. Free, in under a minute.">
+<meta name="twitter:image" content="https://frostactive.com/images/og-aura-1200x630.jpg">
+<link rel="icon" type="image/svg+xml" href='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><circle cx="32" cy="32" r="26" fill="none" stroke="%233A9ED7" stroke-width="8"/><path d="M14 38 Q22 30 28 36 Q32 26 36 36 Q42 30 50 38" fill="none" stroke="%233A9ED7" stroke-width="6" stroke-linecap="round"/></svg>'>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@500;600;700;800&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
+<!-- Analytics: Google Analytics 4 (G-99JHLLHHSR, same property as frostactive.com), loaded only after cookie consent. See the consent script at the end of <body>. -->
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://frostactive.com/#org","name":"FROST Active","legalName":"Crowdiego Labs Pvt Ltd","url":"https://frostactive.com/","logo":"https://frostactive.com/images/frost-wordmark.png","email":"info@frostactive.com","telephone":"+91-9535910144","address":{"@type":"PostalAddress","streetAddress":"Office No. 204, Surya Prema Building, Doddakallasandra","addressLocality":"Bengaluru","addressRegion":"Karnataka","postalCode":"560062","addressCountry":"IN"}},{"@type":"WebApplication","name":"FROST Water Intake Calculator","url":"https://frostactive.com/waterintakecalculator","applicationCategory":"HealthApplication","operatingSystem":"Any","isAccessibleForFree":true,"publisher":{"@id":"https://frostactive.com/#org"}}]}</script>
+<style>
+:root{
+  --blue:#3A9ED7;--blue-deep:#2A80B5;--ice:#BFE6F8;--frost:#EAF5FC;
+  --night:#060F16;--night-2:#0B1A24;--night-3:#112532;
+  --line-d:rgba(191,230,248,.14);--txt-d:rgba(234,245,252,.78);--txt-d2:rgba(234,245,252,.6);
+  --paper:#FFFFFF;--porcelain:#F4F7F9;--ink:#0B1820;--char:#33424C;--mut:#5A6973;--line:#E1E8ED;
+  --grad:linear-gradient(110deg,#E4F4FC 0%,#9AD7F3 42%,#3A9ED7 100%);
+  --grad-ink:linear-gradient(110deg,#2A80B5 0%,#3A9ED7 55%,#6BBBE6 100%);
+  --mint:#5DCAA5;--sky:#29ABE2;--navy:#041828;
+  --d:'Syne',sans-serif;--b:'DM Sans',sans-serif;--ease:cubic-bezier(.2,.7,.1,1);--nav:72px;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--b);font-weight:400;background:var(--paper);color:var(--char);line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--blue);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1160px;margin:0 auto;padding:0 28px}
+.skip{position:absolute;left:-9999px;top:0;z-index:999;background:var(--ink);color:#fff;padding:10px 16px}
+.skip:focus{left:12px;top:12px}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.ph{background:#FFF4D6;color:#6B4700;border-radius:6px;padding:0 6px;font-weight:700;font-size:.86em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.grad{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.grad-ink{background:var(--grad-ink);-webkit-background-clip:text;background-clip:text;color:transparent}
+.eyebrow{display:inline-flex;align-items:center;gap:14px;font-size:11px;font-weight:500;letter-spacing:.32em;text-transform:uppercase;color:var(--blue-deep)}
+.eyebrow::before{content:"";width:28px;height:1px;background:currentColor;opacity:.6}
+.dark .eyebrow{color:var(--ice)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:15px 30px;border-radius:999px;font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;border:1px solid transparent;cursor:pointer;transition:background .3s,color .3s,border-color .3s,transform .3s var(--ease)}
+.btn:hover{transform:translateY(-1px)}
+.btn-ice{background:#fff;color:var(--ink)}.btn-ice:hover{background:var(--ice)}
+.btn-ink{background:var(--ink);color:#fff}.btn-ink:hover{background:var(--blue-deep)}
+.btn-ghost{border-color:var(--line-d);color:#fff;background:transparent}.btn-ghost:hover{border-color:var(--ice)}
+.btn[disabled]{opacity:.6;cursor:wait;transform:none}
+.arrow{display:inline-flex;align-items:center;gap:12px;font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase}
+.arrow::after{content:"";width:22px;height:1px;background:currentColor;transition:width .3s var(--ease)}
+.arrow:hover::after{width:34px}
+/* nav */
+.gnav{position:sticky;top:0;z-index:200;background:rgba(6,15,22,.86);backdrop-filter:blur(20px) saturate(140%);-webkit-backdrop-filter:blur(20px) saturate(140%);border-bottom:1px solid var(--line-d)}
+.gnav-inner{height:var(--nav);display:flex;align-items:center;justify-content:space-between;gap:24px}
+.logo img{height:22px;width:auto}
+.gnav-links{display:flex;gap:30px}
+.gnav-links a{font-size:11.5px;font-weight:500;letter-spacing:.2em;text-transform:uppercase;color:var(--txt-d2);transition:color .25s}
+.gnav-links a:hover,.gnav-links a[aria-current="page"]{color:#fff}
+.gnav-right{display:flex;align-items:center;gap:10px}
+.gnav-cta{padding:10px 20px;border-radius:999px;border:1px solid var(--line-d);color:#fff;font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;transition:background .25s,border-color .25s}
+.gnav-cta:hover,.gnav-cta[aria-current="page"]{border-color:var(--ice);background:rgba(191,230,248,.08)}
+.menu-btn{display:none;width:44px;height:44px;border-radius:50%;border:1px solid var(--line-d);background:transparent;cursor:pointer;align-items:center;justify-content:center}
+.menu-btn span,.menu-btn span::before,.menu-btn span::after{display:block;width:16px;height:1.5px;background:#fff;position:relative;transition:transform .3s}
+.menu-btn span::before,.menu-btn span::after{content:"";position:absolute;left:0}
+.menu-btn span::before{top:-5px}.menu-btn span::after{top:5px}
+.menu-btn[aria-expanded="true"] span{background:transparent}
+.menu-btn[aria-expanded="true"] span::before{transform:translateY(5px) rotate(45deg)}
+.menu-btn[aria-expanded="true"] span::after{transform:translateY(-5px) rotate(-45deg)}
+.mnav{display:none;border-top:1px solid var(--line-d);background:rgba(6,15,22,.97)}
+.mnav.open{display:block}
+.mnav ul{list-style:none;padding:8px 28px 18px}
+.mnav a{display:block;padding:14px 0;border-bottom:1px solid var(--line-d);font-weight:500;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#EAF5FC}
+@media(max-width:900px){.gnav-links{display:none}.menu-btn{display:inline-flex}}
+/* hero bands */
+.dark{background:var(--night);color:var(--txt-d)}
+.band{position:relative;overflow:hidden;padding:clamp(56px,10vh,110px) 0 clamp(48px,8vh,90px)}
+.band.dark{background:radial-gradient(90% 70% at 85% 0%,rgba(58,158,215,.22),transparent 60%),radial-gradient(70% 60% at 0% 100%,rgba(42,128,181,.14),transparent 60%),var(--night)}
+.band h1{font-family:var(--d);font-weight:600;font-size:clamp(38px,6vw,76px);line-height:1.02;letter-spacing:-.035em;color:#fff;margin-top:18px}
+.band .lede{margin-top:18px;max-width:560px;font-size:clamp(16px,1.6vw,18px);font-weight:300;color:var(--txt-d)}
+/* legal / reading pages */
+.doc{padding:clamp(40px,7vh,80px) 0 clamp(60px,10vh,110px);background:var(--porcelain)}
+.doc-grid{display:grid;grid-template-columns:240px minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:start}
+.toc{position:sticky;top:calc(var(--nav) + 24px);font-size:13px}
+.toc b{display:block;font-size:10.5px;font-weight:500;letter-spacing:.24em;text-transform:uppercase;color:var(--mut);margin-bottom:10px}
+.toc ol{list-style:none;border-left:1px solid var(--line)}
+.toc a{display:block;padding:6px 0 6px 16px;margin-left:-1px;border-left:1px solid transparent;color:var(--mut);transition:color .2s,border-color .2s}
+.toc a:hover,.toc a.on{color:var(--ink);border-left-color:var(--blue)}
+.prose{max-width:760px;background:#fff;border:1px solid var(--line);border-radius:24px;padding:clamp(26px,4vw,52px)}
+.prose section+section{margin-top:clamp(28px,4vh,40px);padding-top:clamp(28px,4vh,40px);border-top:1px solid var(--line)}
+.prose h2{font-family:var(--d);font-weight:600;font-size:clamp(20px,2.2vw,24px);letter-spacing:-.015em;color:var(--ink);margin-bottom:12px;scroll-margin-top:calc(var(--nav) + 20px)}
+.prose p,.prose li{font-size:15.5px;font-weight:300;color:var(--char)}
+.prose p+p{margin-top:10px}
+.prose ul{margin-top:10px;padding-left:20px}
+.prose li+li{margin-top:6px}
+.prose a{color:var(--blue-deep);text-decoration:underline;text-underline-offset:3px}
+.prose strong{font-weight:600;color:var(--ink)}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin-top:clamp(26px,4vh,40px);max-width:880px}
+.fact{padding:16px 18px;border-radius:18px;border:1px solid var(--line-d);background:rgba(191,230,248,.05)}
+.fact dt{font-size:10px;font-weight:500;letter-spacing:.22em;text-transform:uppercase;color:var(--txt-d2)}
+.fact dd{margin-top:6px;font-family:var(--d);font-weight:600;font-size:16px;color:#fff;line-height:1.25}
+.updated{margin-top:14px;font-size:12.5px;color:var(--txt-d2)}
+@media(max-width:900px){.doc-grid{grid-template-columns:1fr}.toc{position:static;background:#fff;border:1px solid var(--line);border-radius:18px;padding:14px 18px}.toc ol{display:flex;flex-wrap:wrap;gap:4px 14px;border:0}.toc a{padding:4px 0;border:0}}
+/* footer: matches the FROST Aura page */
+footer{position:relative;background:radial-gradient(60% 120% at 12% 0%,rgba(58,158,215,.14),transparent 60%),var(--night);padding:clamp(40px,7vh,72px) 0 22px;font-size:14px;color:var(--txt-d2)}
+footer::before{content:"";position:absolute;left:0;right:0;top:0;height:1px;background:linear-gradient(90deg,transparent,rgba(191,230,248,.5) 30%,rgba(58,158,215,.8) 50%,rgba(191,230,248,.5) 70%,transparent)}
+.foot-grid{display:grid;grid-template-columns:minmax(240px,1.1fr) minmax(0,2.6fr);gap:clamp(24px,4vw,64px);align-items:start}
+.foot-brand{display:flex;flex-direction:column;align-items:flex-start;max-width:320px}
+.foot-brand img{height:22px;width:auto}
+.foot-brand p{margin-top:12px;font-size:12.5px;line-height:1.6;color:var(--txt-d2)}
+.foot-brand .mail{margin-top:8px;font-size:13.5px;color:var(--ice);border-bottom:1px solid rgba(191,230,248,.3);padding-bottom:1px;transition:border-color .2s}
+.foot-brand .mail:hover{border-color:var(--ice)}
+.social{display:flex;gap:8px;margin-top:14px}
+.social a{width:34px;height:34px;border-radius:50%;border:1px solid var(--line-d);display:grid;place-items:center;transition:border-color .25s,background .25s}
+.social a:hover{background:rgba(58,158,215,.18);border-color:rgba(58,158,215,.6)}
+.social svg{width:15px;height:15px;fill:#EAF5FC}
+.foot-links{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px clamp(16px,2.4vw,36px)}
+.foot-links h4{margin-bottom:12px;font-size:10px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:var(--ice)}
+.foot-links ul{list-style:none;display:flex;flex-direction:column;gap:7px;font-size:13px}
+.foot-links a{color:var(--txt-d);transition:color .2s,padding .25s var(--ease)}
+.foot-links a:hover{color:#fff;padding-left:4px}
+.foot-base{margin-top:clamp(24px,4vh,40px);padding-top:16px;border-top:1px solid var(--line-d);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;font-size:11.5px;color:var(--txt-d2)}
+.foot-base .tagline{font-family:var(--d);font-weight:600;letter-spacing:.3em;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+@media(max-width:900px){
+  footer{padding:24px 0 16px}
+  .foot-grid{grid-template-columns:1fr;gap:16px}
+  .foot-brand{display:grid;grid-template-columns:auto 1fr;align-items:center;max-width:none;width:100%;gap:6px 12px}
+  .foot-brand img{height:20px}
+  .foot-brand p{grid-column:1/-1;grid-row:3;margin-top:2px;font-size:12px}
+  .foot-brand .mail{grid-row:2;grid-column:1;margin:0;font-size:12.5px;justify-self:start}
+  .social{grid-row:1/span 2;grid-column:2;justify-self:end;margin:0;gap:6px}
+  .social a{width:32px;height:32px}
+  .foot-links{grid-template-columns:1fr;gap:8px}
+  .foot-links>div{display:flex;align-items:baseline;gap:10px;padding-top:8px;border-top:1px solid var(--line-d)}
+  .foot-links h4{flex:0 0 70px;margin:0;font-size:9px;letter-spacing:.18em}
+  .foot-links ul{flex-direction:row;flex-wrap:wrap;gap:4px 14px;font-size:12.5px}
+  .foot-links a:hover{padding-left:0}
+  .foot-base{margin-top:14px;padding-top:10px;font-size:10.5px}
+}
+/* reveal */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+/* consent */
+.consent{position:fixed;left:50%;bottom:18px;z-index:400;width:min(560px,calc(100% - 24px));display:flex;align-items:center;gap:14px 18px;padding:12px 12px 12px 22px;border-radius:999px;background:rgba(6,15,22,.92);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid var(--line-d);box-shadow:0 18px 50px rgba(0,0,0,.35);color:var(--txt-d);font-size:13px;line-height:1.45;opacity:0;transform:translate(-50%,16px);transition:opacity .35s ease,transform .35s var(--ease)}
+.consent.in{opacity:1;transform:translate(-50%,0)}
+.consent p{flex:1;margin:0}
+.consent a{color:var(--ice);text-decoration:underline;text-underline-offset:3px}
+.consent-btns{display:flex;gap:6px;flex:none}
+.consent button{border-radius:999px;padding:9px 16px;font:600 11.5px/1 var(--b);letter-spacing:.08em;text-transform:uppercase;cursor:pointer}
+.consent-no{background:none;border:1px solid var(--line-d);color:var(--txt-d)}
+.consent-yes{background:var(--ice);border:1px solid var(--ice);color:var(--night)}
+@media(max-width:560px){.consent{flex-direction:column;align-items:stretch;border-radius:20px;padding:14px 16px}.consent-btns button{flex:1}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}html{scroll-behavior:auto}}
+
+.hero2{position:relative;overflow:hidden;background:radial-gradient(80% 70% at 90% 0%,rgba(58,158,215,.24),transparent 60%),radial-gradient(60% 50% at 0% 100%,rgba(41,171,226,.12),transparent 60%),var(--night);color:var(--txt-d);padding:clamp(44px,8vh,96px) 0 clamp(44px,8vh,96px)}
+.hero2-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.hero2 h1{font-family:var(--d);font-weight:600;font-size:clamp(38px,5.4vw,70px);line-height:1.02;letter-spacing:-.035em;color:#fff;margin-top:16px}
+.hero2 .lede{margin-top:18px;max-width:520px;font-size:clamp(16px,1.6vw,18px);font-weight:300;color:var(--txt-d)}
+.hero2 .eyebrow{color:var(--ice)}
+.btns{display:flex;flex-wrap:wrap;gap:14px 22px;align-items:center;margin-top:clamp(22px,4vh,36px)}
+.hero-pic{margin:0;border-radius:28px;overflow:hidden;border:1px solid var(--line-d);box-shadow:0 40px 80px rgba(0,0,0,.4);aspect-ratio:3/2;background:var(--night-3)}
+.hero-pic img{width:100%;height:100%;object-fit:cover}
+.hero-art{margin:0;border-radius:28px;background:#fff;padding:clamp(14px,2vw,26px);box-shadow:0 40px 80px rgba(0,0,0,.35)}
+.hero-art svg{display:block;width:100%;height:auto}
+.ed-eyes{transform-box:fill-box;transform-origin:center;animation:blink 5s ease-in-out infinite}
+@keyframes blink{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.12)}}
+.ed-bub{animation:bob 3.2s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
+.ed-smoke{animation:smoke 4s ease-in-out infinite}@keyframes smoke{0%,100%{opacity:.35}50%{opacity:.85}}
+.ed-waves{animation:smoke 2.4s ease-in-out infinite}
+.ed-pomo{animation:pomo 6s linear infinite}@keyframes pomo{from{stroke-dashoffset:69.1}to{stroke-dashoffset:0}}
+.ed-chk{stroke-dasharray:16;animation:chk 3s ease-in-out infinite}@keyframes chk{0%,20%{stroke-dashoffset:16}45%,100%{stroke-dashoffset:0}}
+.sec{padding:clamp(56px,9vh,104px) 0}
+.sec.alt{background:var(--porcelain)}
+.sec.dk{background:var(--night);color:var(--txt-d)}
+.sec-h{text-align:center;max-width:720px;margin:0 auto}
+.sec-h h2{font-family:var(--d);font-weight:600;font-size:clamp(28px,3.8vw,46px);line-height:1.06;letter-spacing:-.025em;color:var(--ink);margin-top:12px}
+.sec.dk .sec-h h2{color:#fff}
+.sec-h p{margin-top:12px;font-size:16px;font-weight:300;color:var(--mut)}
+.sec.dk .sec-h p{color:var(--txt-d)}
+.cards{display:grid;grid-template-columns:repeat(var(--n,4),minmax(0,1fr));gap:14px;margin-top:clamp(28px,5vh,48px)}
+.card{background:#fff;border:1px solid var(--line);border-radius:22px;padding:26px 24px;transition:transform .4s var(--ease),box-shadow .4s,border-color .4s}
+.card:hover{transform:translateY(-4px);border-color:rgba(58,158,215,.38);box-shadow:0 18px 40px rgba(42,128,181,.14)}
+.card .ic{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:var(--frost);color:var(--blue-deep)}
+.card .ic svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.card b{display:block;margin-top:16px;font-family:var(--d);font-weight:600;font-size:19px;color:var(--ink);letter-spacing:-.01em}
+.card p{margin-top:6px;font-size:14.5px;font-weight:300;color:var(--char)}
+.steps3{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:clamp(28px,5vh,48px) auto 0;max-width:1000px;counter-reset:s}
+.steps3 li{background:rgba(191,230,248,.05);border:1px solid var(--line-d);border-radius:22px;padding:24px}
+.sec:not(.dk) .steps3 li{background:#fff;border-color:var(--line)}
+.steps3 li::before{counter-increment:s;content:"0" counter(s);font-family:var(--d);font-weight:600;font-size:12px;letter-spacing:.2em;color:var(--ice)}
+.sec:not(.dk) .steps3 li::before{color:var(--blue-deep)}
+.steps3 b{display:block;margin-top:10px;font-family:var(--d);font-weight:600;font-size:19px;color:#fff}
+.sec:not(.dk) .steps3 b{color:var(--ink)}
+.steps3 span{display:block;margin-top:4px;font-size:14.5px;font-weight:300}
+.day3{list-style:none;max-width:760px;margin:clamp(28px,5vh,44px) auto 0;border-left:1px solid var(--line);padding-left:28px}
+.day3 li{position:relative;padding:4px 0 26px}
+.day3 li::before{content:"";position:absolute;left:-34px;top:9px;width:11px;height:11px;border-radius:50%;background:#fff;border:2px solid var(--blue)}
+.day3 time{font-family:var(--d);font-weight:600;font-size:13px;letter-spacing:.14em;color:var(--blue-deep)}
+.day3 b{display:block;margin-top:2px;font-family:var(--d);font-weight:600;font-size:19px;color:var(--ink)}
+.day3 span{display:block;font-size:15px;font-weight:300}
+.note-s{margin-top:4px;text-align:center;font-size:12.5px;color:var(--mut)}
+.cta{position:relative;overflow:hidden;border-radius:32px;padding:clamp(32px,6vh,64px) clamp(24px,5vw,64px);background:radial-gradient(circle at 12% 0%,rgba(58,158,215,.3),transparent 50%),radial-gradient(circle at 90% 100%,rgba(41,171,226,.16),transparent 45%),#0C1B26;border:1px solid var(--line-d);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px 40px;align-items:center;color:var(--txt-d)}
+.cta h2{font-family:var(--d);font-weight:600;font-size:clamp(26px,3.4vw,40px);line-height:1.08;letter-spacing:-.02em;color:#fff}
+.cta p{margin-top:8px;font-size:15px}
+.cta .price{font-family:var(--d);font-weight:500;font-size:clamp(36px,4.6vw,56px);line-height:1;letter-spacing:-.03em;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;margin-top:14px}
+.disclaimer{max-width:760px;margin:clamp(22px,4vh,36px) auto 0;padding:16px 20px;border-radius:16px;background:var(--frost);border:1px solid #D2E8F5;font-size:14px;color:var(--char)}
+.disclaimer b{color:var(--ink)}
+/* forms */
+.lead{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,5vw,64px);align-items:start}
+.lead h2{font-family:var(--d);font-weight:600;font-size:clamp(28px,3.6vw,44px);line-height:1.06;letter-spacing:-.025em;color:var(--ink);margin-top:12px}
+.lead .side p{margin-top:12px;font-size:15.5px;font-weight:300;max-width:420px}
+.lead .side ul{list-style:none;margin-top:18px}
+.lead .side li{position:relative;padding:8px 0 8px 22px;font-size:14.5px;border-bottom:1px solid var(--line)}
+.lead .side li::before{content:"";position:absolute;left:0;top:50%;width:8px;height:8px;margin-top:-4px;border-radius:50%;background:var(--mint)}
+.fcard{background:#fff;border:1px solid var(--line);border-radius:26px;padding:clamp(22px,3vw,34px);box-shadow:0 24px 60px rgba(18,34,43,.08)}
+.fld{margin-top:14px}.fld:first-child{margin-top:0}
+.fld label{display:block;font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--ink);margin-bottom:7px}
+.fld label small{font-weight:400;letter-spacing:.04em;text-transform:none;color:var(--mut)}
+.fld input,.fld select,.fld textarea{width:100%;padding:13px 16px;border-radius:14px;border:1.5px solid var(--line);background:var(--porcelain);font-size:15px;color:var(--ink);transition:border-color .2s,background .2s}
+.fld textarea{min-height:110px;resize:vertical;line-height:1.5}
+.fld input:focus,.fld select:focus,.fld textarea:focus{outline:none;border-color:var(--blue);background:#fff}
+.fld [aria-invalid="true"]{border-color:#C0392B;background:#FDF3F2}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.row2 .fld{margin-top:14px}
+.chk{display:flex;gap:10px;align-items:flex-start;margin-top:14px;font-size:13.5px;cursor:pointer}
+.chk input{margin-top:3px;width:17px;height:17px;accent-color:var(--blue-deep);flex:none}
+.chk a{color:var(--blue-deep);text-decoration:underline;text-underline-offset:3px}
+.fcard .btn{width:100%;margin-top:18px;padding:17px}
+.fmsg{margin-top:12px;font-size:13.5px;color:var(--mut);min-height:1.4em}
+.fmsg.err{color:#C0392B}
+.fdone{display:none;text-align:center;padding:30px 0 10px}
+.fdone .tick{width:64px;height:64px;margin:0 auto 14px;border-radius:50%;display:grid;place-items:center;background:var(--frost)}
+.fdone .tick svg{width:30px;height:30px;fill:none;stroke:var(--blue-deep);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:30;stroke-dashoffset:30;animation:tick .7s .2s ease forwards}
+@keyframes tick{to{stroke-dashoffset:0}}
+.fdone b{display:block;font-family:var(--d);font-weight:600;font-size:24px;color:var(--ink)}
+.fdone p{margin-top:6px;color:var(--mut)}
+.fcard.sent form{display:none}.fcard.sent .fdone{display:block}
+@media(max-width:900px){.hero2-grid,.lead{grid-template-columns:1fr}.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.steps3{grid-template-columns:1fr}.cta{grid-template-columns:1fr}}
+@media(max-width:560px){.cards{grid-template-columns:1fr}.row2{grid-template-columns:1fr}.row2 .fld+.fld{margin-top:14px}}
+
+.wic-hero .lede{max-width:540px}
+.wic-badge{display:inline-flex;align-items:center;gap:8px;margin-top:18px;padding:7px 14px;border-radius:999px;border:1px solid var(--line-d);background:rgba(191,230,248,.06);font-size:12px;font-weight:500;letter-spacing:.06em;color:var(--ice)}
+.wic-badge i{width:7px;height:7px;border-radius:50%;background:var(--mint);box-shadow:0 0 10px rgba(93,202,165,.9)}
+.wic-stats{list-style:none;display:grid;gap:12px}
+.wic-stats li{position:relative;overflow:hidden;display:flex;align-items:center;gap:18px;padding:20px 22px;border-radius:22px;background:rgba(191,230,248,.05);border:1px solid var(--line-d);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.wic-stats li::after{content:"";position:absolute;inset:0;background:linear-gradient(120deg,transparent 40%,rgba(255,255,255,.06) 50%,transparent 60%);pointer-events:none}
+.wic-stats b{flex:none;min-width:96px;font-family:var(--d);font-weight:600;font-size:clamp(30px,3.4vw,40px);line-height:1;letter-spacing:-.03em;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.wic-stats span{font-size:14px;color:var(--txt-d)}
+.wic-src{margin-top:12px;font-size:12px;color:var(--txt-d2)}
+.wic{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(20px,3vw,36px);align-items:start}
+.wic-form{background:#fff;border:1px solid var(--line);border-radius:28px;padding:clamp(22px,3vw,38px);box-shadow:0 24px 60px rgba(18,34,43,.07)}
+.grp{margin:0}
+.grp+.grp{margin-top:30px;padding-top:28px;border-top:1px solid var(--line)}
+.grp .gh{display:flex;align-items:center;gap:12px;line-height:1.25;padding:0;margin-bottom:16px;font-family:var(--d);font-weight:600;font-size:19px;letter-spacing:-.01em;color:var(--ink)}
+.grp .gh .n{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--frost);font-size:11.5px;letter-spacing:.06em;color:var(--blue-deep)}
+.grp .hint{margin:-8px 0 14px;font-size:13.5px;color:var(--mut)}
+.req{color:#C0392B}
+.opt-l{font-weight:400;letter-spacing:.04em;text-transform:none;color:var(--mut)}
+.wic .fld label,.wic .lbl{display:block;font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--ink);margin-bottom:7px}
+.ferr{display:none;margin-top:6px;font-size:13px;color:#C0392B}
+.has-err .ferr{display:block}
+.seg2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.tile{position:relative;display:block;cursor:pointer}
+.tile input{position:absolute;opacity:0;width:1px;height:1px}
+.tile>span{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;height:100%;padding:14px 10px;border-radius:16px;border:1.5px solid var(--line);background:var(--porcelain);text-align:center;transition:border-color .2s,background .2s,box-shadow .2s,transform .2s var(--ease)}
+.tile:hover>span{border-color:rgba(58,158,215,.45)}
+.tile input:checked+span{border-color:var(--blue);background:var(--frost);box-shadow:0 8px 22px rgba(42,128,181,.14)}
+.tile input:focus-visible+span{outline:2px solid var(--blue);outline-offset:3px}
+.tile b{font-family:var(--d);font-weight:600;font-size:15.5px;color:var(--ink)}
+.tile small{font-size:12px;color:var(--mut)}
+.tile .em{font-size:22px;line-height:1.2}
+.act5{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}
+.act5 .tile b{font-size:13.5px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{position:relative;cursor:pointer}
+.chip input{position:absolute;opacity:0;width:1px;height:1px}
+.chip span{display:inline-flex;align-items:center;gap:7px;padding:10px 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--porcelain);font-size:14px;font-weight:500;color:var(--ink);transition:border-color .2s,background .2s}
+.chip input:checked+span{border-color:var(--blue);background:var(--frost)}
+.chip input:checked+span::after{content:"";width:6px;height:10px;margin-left:2px;border:solid var(--blue-deep);border-width:0 2px 2px 0;transform:rotate(45deg) translateY(-2px)}
+.chip input:focus-visible+span{outline:2px solid var(--blue);outline-offset:3px}
+.hrow{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:7px}
+.hrow .lbl{margin:0}
+.unit{display:inline-flex;padding:3px;border-radius:999px;background:var(--porcelain);border:1px solid var(--line)}
+.unit label{position:relative;cursor:pointer}
+.unit input{position:absolute;opacity:0;width:1px;height:1px}
+.unit span{display:block;padding:5px 12px;border-radius:999px;font-size:12px;font-weight:600;letter-spacing:.06em;color:var(--mut);transition:background .2s,color .2s}
+.unit input:checked+span{background:#fff;color:var(--ink);box-shadow:0 2px 8px rgba(18,34,43,.1)}
+.unit input:focus-visible+span{outline:2px solid var(--blue);outline-offset:2px}
+.hin{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.sfx{position:relative}
+.sfx input{padding-right:46px}
+.sfx em{position:absolute;right:16px;top:50%;transform:translateY(-50%);font-style:normal;font-size:13px;color:var(--mut);pointer-events:none}
+.wic .fld input,.wic .fld select{width:100%;padding:13px 16px;border-radius:14px;border:1.5px solid var(--line);background:var(--porcelain);font-size:15px;color:var(--ink);transition:border-color .2s,background .2s}
+.wic .fld input:focus,.wic .fld select:focus{outline:none;border-color:var(--blue);background:#fff}
+.wic [aria-invalid="true"]{border-color:#C0392B!important;background:#FDF3F2!important}
+.wic .fld{margin-top:14px}
+.wic .row2 .fld,.wic .grp>.fld:first-of-type{margin-top:0}
+.wic .row2{gap:12px}
+.wic .row2+.fld,.wic .row2+.row2{margin-top:14px}
+.ehint{margin-top:8px;font-size:13px;color:var(--mut)}
+.wic-acts{display:flex;flex-wrap:wrap;align-items:center;gap:14px 24px;margin-top:26px}
+.wic-acts .btn{flex:1 1 260px;padding:18px 26px}
+.wic-acts .arrow{color:var(--blue-deep)}
+/* result */
+.wic-res{position:sticky;top:calc(var(--nav) + 20px);scroll-margin-top:calc(var(--nav) + 20px)}
+.wic-res.live{position:static}
+.rcard{position:relative;overflow:hidden;border-radius:28px;background:#fff;border:1px solid var(--line);box-shadow:0 24px 60px rgba(18,34,43,.08)}
+.r-empty{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;min-height:420px;padding:40px 28px;text-align:center;font-size:15px;color:var(--mut)}
+.r-empty svg{width:44px;height:52px;animation:drip 2.8s var(--ease) infinite}
+@keyframes drip{0%,100%{transform:translateY(0)}50%{transform:translateY(6px)}}
+.r-empty.err{color:#C0392B}
+.r-top{position:relative;padding:clamp(24px,3vw,32px);background:radial-gradient(90% 80% at 100% 0%,rgba(58,158,215,.3),transparent 60%),var(--night);color:var(--txt-d);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:18px;align-items:center}
+.r-top .eyebrow{color:var(--ice)}
+.r-sub{margin-top:10px;font-size:13px;letter-spacing:.04em;color:var(--txt-d2)}
+.r-num{font-family:var(--d);font-weight:600;font-size:clamp(54px,6.4vw,76px);line-height:1;letter-spacing:-.04em;color:#fff;margin-top:4px}
+.r-num small{font-size:.42em;margin-left:4px;letter-spacing:-.01em;color:var(--ice)}
+.r-unit{font-size:13px;color:var(--txt-d2)}
+.r-gl{display:flex;align-items:center;gap:12px;margin-top:16px;padding-top:16px;border-top:1px solid var(--line-d)}
+.r-gl b{font-family:var(--d);font-weight:600;font-size:26px;color:#fff;line-height:1}
+.r-gl span{font-size:12.5px;color:var(--txt-d)}
+.r-gl svg{width:22px;height:28px;flex:none}
+.glass{width:clamp(92px,10vw,120px);height:auto}
+.glass .lvl{transition:transform 1.4s var(--ease)}
+.glass .wv{animation:wv 3.6s linear infinite}
+.glass .wv2{animation:wv 5.4s linear infinite reverse;opacity:.55}
+@keyframes wv{from{transform:translateX(0)}to{transform:translateX(-60px)}}
+.glass .bb{animation:rise 3.4s ease-in infinite;opacity:0}
+.glass .bb:nth-of-type(2){animation-delay:1.1s}.glass .bb:nth-of-type(3){animation-delay:2.2s}
+@keyframes rise{0%{transform:translateY(0);opacity:0}15%{opacity:.8}100%{transform:translateY(-70px);opacity:0}}
+.glass-cap{margin-top:6px;text-align:center;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--txt-d2)}
+.r-body{padding:clamp(22px,3vw,30px)}
+.bar{display:grid;grid-template-columns:118px minmax(0,1fr) 66px;align-items:center;gap:12px}
+.bar+.bar{margin-top:14px}
+.bar>span:first-child{font-size:13px;font-weight:500;color:var(--char)}
+.bar .t{height:10px;border-radius:999px;background:var(--porcelain);border:1px solid var(--line);overflow:hidden}
+.bar .f{height:100%;width:0;border-radius:999px;background:var(--blue);transition:width 1s var(--ease)}
+.bar .v{text-align:right;font-family:var(--d);font-weight:600;font-size:15px;color:var(--ink)}
+.r-note{margin-top:18px;padding:14px 16px;border-radius:14px;background:var(--frost);font-size:13.5px;color:var(--char)}
+.r-note strong{color:var(--ink)}
+.st{margin-top:16px;padding:16px 18px;border-radius:16px;border:1px solid;font-size:14px}
+.st-h{display:flex;align-items:center;gap:10px;font-family:var(--d);font-weight:600;font-size:17px;color:var(--ink)}
+.st-h i{font-style:normal;font-size:20px;line-height:1}
+.st p{margin-top:6px;color:var(--char)}
+.st ul{margin:8px 0 0 18px}
+.st li{margin-top:3px;color:var(--char)}
+.st a{display:inline-block;margin-top:10px;font-size:12.5px;font-weight:600;color:var(--blue-deep);text-decoration:underline;text-underline-offset:3px}
+.st.optimal,.st.good{background:#EEF7EF;border-color:#CDE6CF}
+.st.over{background:#FFF7E3;border-color:#F3DFA6}
+.st.warn{background:#FDF1F0;border-color:#F3CFCB}
+.st.track{background:var(--frost);border-color:#D2E8F5}
+.r-disc{margin-top:16px;font-size:12.5px;line-height:1.55;color:var(--mut)}
+.r-disc b{color:var(--char)}
+.r-live[hidden],.r-empty[hidden]{display:none}
+/* how */
+.how4{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:clamp(28px,5vh,44px);counter-reset:h}
+.how4 li{padding:22px;border-radius:20px;background:#fff;border:1px solid var(--line)}
+.how4 li::before{counter-increment:h;content:"0" counter(h);font-family:var(--d);font-weight:600;font-size:12px;letter-spacing:.2em;color:var(--blue-deep)}
+.how4 b{display:block;margin-top:8px;font-family:var(--d);font-weight:600;font-size:17px;color:var(--ink)}
+.how4 span{display:block;margin-top:4px;font-size:14px;font-weight:300;color:var(--char)}
+@media(max-width:1020px){.wic{grid-template-columns:1fr}.wic-res{position:static}.how4{grid-template-columns:1fr 1fr}}
+@media(max-width:640px){.act5{grid-template-columns:repeat(3,minmax(0,1fr))}.how4{grid-template-columns:1fr}.bar{grid-template-columns:92px minmax(0,1fr) 58px;gap:10px}.r-top{grid-template-columns:1fr auto}.wic .row2{grid-template-columns:1fr 1fr}.wic .row2.env{grid-template-columns:1fr}.wic .row2.env .fld+.fld{margin-top:14px}.wic-stats b{min-width:80px}}
+@media(max-width:380px){.act5{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<nav class="gnav" aria-label="Main">
+  <div class="wrap gnav-inner">
+    <a class="logo" href="/" aria-label="FROST Active home"><img src="/images/frost-wordmark.png" width="520" height="104" alt="FROST"></a>
+    <div class="gnav-links"><a href="/how">FROST Aura</a><a href="/how#editions">Editions</a><a href="/teams">For Teams</a><a href="/science">Science</a><a href="https://habit.frostactive.com/" target="_blank" rel="noopener">Web App</a></div>
+    <div class="gnav-right">
+      <a class="gnav-cta" href="/prebook">Pre-book</a>
+      <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="mnav" aria-label="Open menu"><span></span></button>
+    </div>
+  </div>
+  <div class="mnav" id="mnav"><ul><li><a href="/how">FROST Aura</a></li><li><a href="/how#editions">Editions</a></li><li><a href="/teams">For Teams</a></li><li><a href="/science">The Science</a></li><li><a href="/waterintakecalculator" aria-current="page">Water Intake Calculator</a></li><li><a href="https://habit.frostactive.com/" target="_blank" rel="noopener">Web App</a></li><li><a href="/contact">Contact</a></li></ul></div>
+</nav>
+<main id="main">
+<section class="hero2 wic-hero">
+  <div class="wrap hero2-grid">
+    <div>
+      <div class="eyebrow reveal">Hydration Science</div>
+      <h1 class="reveal">Water Intake <span class="grad">Calculator</span></h1>
+      <p class="lede reveal">Discover exactly how much water your body needs, based on your biology, activity and environment.</p>
+      <p class="wic-badge reveal"><i aria-hidden="true"></i>Personalised for you</p>
+      <div class="btns reveal"><a class="btn btn-ice" href="#calc">Start calculating</a></div>
+    </div>
+    <div class="reveal">
+      <ul class="wic-stats">
+        <li><b>2.7L</b><span>Average daily requirement for women</span></li>
+        <li><b>3.7L</b><span>Average daily requirement for men</span></li>
+        <li><b>~20%</b><span>of daily water comes from food</span></li>
+      </ul>
+      <p class="wic-src">Total water from drinks and food, adequate intake for adults. Source: US National Academies, Dietary Reference Intakes for Water (2004).</p>
+    </div>
+  </div>
+</section>
+<section class="sec alt" id="calc">
+  <div class="wrap wic">
+    <div class="wic-form reveal" id="wicForm">
+      <div class="grp" role="group" aria-labelledby="g1"><h2 class="gh" id="g1"><span class="n">01</span>Body Parameters</h2>
+        <span class="lbl" id="gLbl">Gender</span>
+        <div class="seg2" role="radiogroup" aria-labelledby="gLbl">
+          <label class="tile"><input type="radio" name="gender" value="male" checked><span><b>♂ Male</b><small>Biological gender</small></span></label>
+          <label class="tile"><input type="radio" name="gender" value="female"><span><b>♀ Female</b><small>Biological gender</small></span></label>
+        </div>
+        <div class="row2" style="margin-top:16px">
+          <div class="fld" id="fAge"><label for="age">Age (years) <span class="req" aria-hidden="true">*</span></label>
+            <input id="age" type="number" inputmode="numeric" min="2" max="120" placeholder="30" aria-describedby="eAge" required>
+            <p class="ferr" id="eAge">Enter an age between 2 and 120</p></div>
+          <div class="fld" id="fWeight"><label for="weight">Weight (kg) <span class="req" aria-hidden="true">*</span></label>
+            <div class="sfx"><input id="weight" type="number" inputmode="decimal" min="20" max="300" step="0.1" placeholder="70" aria-describedby="eWeight" required><em aria-hidden="true">kg</em></div>
+            <p class="ferr" id="eWeight">Enter a weight between 20 and 300 kg</p></div>
+        </div>
+        <div class="fld" id="fHeight">
+          <div class="hrow"><span class="lbl" id="hLbl">Height <span class="req" aria-hidden="true">*</span></span>
+            <div class="unit" role="radiogroup" aria-label="Height unit">
+              <label><input type="radio" name="heightUnit" value="feet" checked><span>ft/in</span></label>
+              <label><input type="radio" name="heightUnit" value="cm"><span>cm</span></label>
+            </div></div>
+          <div class="hin" id="hFeet">
+            <div class="sfx"><input id="heightFt" type="number" inputmode="numeric" min="1" max="8" placeholder="5" aria-label="Height, feet" aria-describedby="eHeight"><em aria-hidden="true">ft</em></div>
+            <div class="sfx"><input id="heightIn" type="number" inputmode="numeric" min="0" max="11" placeholder="7" aria-label="Height, inches" aria-describedby="eHeight"><em aria-hidden="true">in</em></div>
+          </div>
+          <div id="hCm" hidden>
+            <div class="sfx"><input id="heightCm" type="number" inputmode="decimal" min="50" max="250" placeholder="170" aria-label="Height, centimetres" aria-describedby="eHeight"><em aria-hidden="true">cm</em></div>
+          </div>
+          <p class="ferr" id="eHeight">Please enter a valid height</p>
+        </div>
+      </div>
+      <div class="grp" role="group" aria-labelledby="g2"><h2 class="gh" id="g2"><span class="n">02</span>Activity Level</h2>
+        <div class="act5" role="radiogroup" aria-label="Activity level">
+          <label class="tile"><input type="radio" name="activity" value="sedentary" checked><span><i class=em aria-hidden=true>🧘</i><b>Sedentary</b></span></label><label class="tile"><input type="radio" name="activity" value="light"><span><i class=em aria-hidden=true>🚶</i><b>Light</b></span></label><label class="tile"><input type="radio" name="activity" value="moderate"><span><i class=em aria-hidden=true>🏃</i><b>Moderate</b></span></label><label class="tile"><input type="radio" name="activity" value="high"><span><i class=em aria-hidden=true>🏋️</i><b>High</b></span></label><label class="tile"><input type="radio" name="activity" value="extreme"><span><i class=em aria-hidden=true>🔥</i><b>Extreme</b></span></label>
+        </div>
+      </div>
+      <div class="grp" role="group" aria-labelledby="g3"><h2 class="gh" id="g3"><span class="n">03</span>Additional Water Sources</h2>
+        <p class="hint">Select all that apply. These count toward your daily fluids.</p>
+        <div class="chips">
+          <label class="chip"><input type="checkbox" name="chips" value="tea"><span><i aria-hidden="true" style="font-style:normal">🍵</i>Tea</span></label><label class="chip"><input type="checkbox" name="chips" value="coffee"><span><i aria-hidden="true" style="font-style:normal">☕</i>Coffee</span></label><label class="chip"><input type="checkbox" name="chips" value="juice"><span><i aria-hidden="true" style="font-style:normal">🧃</i>Juice</span></label><label class="chip"><input type="checkbox" name="chips" value="milk"><span><i aria-hidden="true" style="font-style:normal">🥛</i>Milk</span></label><label class="chip"><input type="checkbox" name="chips" value="soda"><span><i aria-hidden="true" style="font-style:normal">🥤</i>Soda</span></label><label class="chip"><input type="checkbox" name="chips" value="food"><span><i aria-hidden="true" style="font-style:normal">🥗</i>Food, Fruits &amp; Vegetables</span></label>
+        </div>
+      </div>
+      <div class="grp" role="group" aria-labelledby="g4"><h2 class="gh" id="g4"><span class="n">04</span>Environment &amp; Current Habits</h2>
+        <div class="row2 env">
+          <div class="fld"><label for="climate">Climate <span class="opt-l">(optional)</span></label>
+            <select id="climate"><option value="">Choose your climate</option><option value="cold">❄️ Cold</option><option value="temperate">🌤️ Temperate</option><option value="hot">☀️ Hot</option><option value="humid">💨 Hot &amp; Humid</option></select></div>
+          <div class="fld"><label for="curr">Current water intake <span class="opt-l">(litres / day)</span></label>
+            <select id="curr"><option value="">Your daily estimate</option><option value="0.5">Less than 1 L</option><option value="1.5">1 – 2 L</option><option value="2.5">2 – 3 L</option><option value="3.5">3 – 4 L</option><option value="4.5">More than 4 L</option></select></div>
+        </div>
+      </div>
+      <div class="grp" role="group" aria-labelledby="g5"><h2 class="gh" id="g5"><span class="n">05</span>Get Your Free Hydration Plan</h2>
+        <div class="fld" id="fEmail"><label for="email">Email address <span class="req" aria-hidden="true">*</span></label>
+          <input id="email" type="email" autocomplete="email" placeholder="you@example.com" aria-describedby="eEmail eHint" required>
+          <p class="ferr" id="eEmail">Please enter a valid email address</p>
+          <p class="ehint" id="eHint">Enter your email to get free 7-day hydration tips directly to your inbox!</p></div>
+      </div>
+      <div class="wic-acts">
+        <button class="btn btn-ink" type="button" id="calcBtn">Calculate My Water Intake</button>
+        <a class="arrow" href="/prebook">Pre-book FROST Aura</a>
+      </div>
+    </div>
+
+    <aside class="wic-res reveal" id="wicRes" aria-label="Your results">
+      <div class="rcard" aria-live="polite">
+        <div class="r-empty" id="rEmpty">
+          <svg viewBox="0 0 32 38" aria-hidden="true"><path d="M16 2C16 2,2 14,2 22C2 31,8 36,16 36C24 36,30 31,30 22C30 14,16 2,16 2Z" fill="#29ABE2"/><path d="M10 24a6 6 0 0 0 5 6" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round" opacity=".7"/></svg>
+          <p id="rEmptyMsg">Fill in the fields above and hit Calculate</p>
+        </div>
+        <div class="r-live" id="rLive" hidden>
+          <div class="r-top">
+            <div>
+              <div class="eyebrow">Your Results</div>
+              <p class="r-sub">Daily Water Requirement</p>
+              <p class="r-num"><span id="rNum">0.0</span><small>L</small></p>
+              <p class="r-unit">litres per day</p>
+              <div class="r-gl"><svg viewBox="0 0 32 40" aria-hidden="true"><path d="M5 4 L7 36 Q7.5 38 10 38 L22 38 Q24.5 38 25 36 L27 4 Z" fill="rgba(255,255,255,.12)" stroke="rgba(234,245,252,.75)" stroke-width="1.6" stroke-linejoin="round"/><path d="M6.4 20 L7.6 36 Q8 37 10 37 L22 37 Q24 37 24.4 36 L25.6 20 Q16 17.6 6.4 20Z" fill="#9AD7F3"/></svg><div><b id="rGl">0</b><br><span>Standard Glasses (250 ml)</span></div></div>
+            </div>
+            <div aria-hidden="true">
+              <svg class="glass" viewBox="0 0 100 140">
+                <defs><clipPath id="gClip"><path d="M14 10 L22 128 Q23 134 30 134 L70 134 Q77 134 78 128 L86 10 Z"/></clipPath></defs>
+                <g clip-path="url(#gClip)">
+                  <rect x="0" y="0" width="100" height="140" fill="rgba(191,230,248,.06)"/>
+                  <g class="lvl" id="gLvl" style="transform:translateY(124px)">
+                    <path class="wv2" d="M0 10 Q15 4 30 10 T60 10 T90 10 T120 10 T150 10 T180 10 V160 H0Z" fill="#3A9ED7"/>
+                    <path class="wv" d="M0 12 Q15 6 30 12 T60 12 T90 12 T120 12 T150 12 T180 12 V160 H0Z" fill="#9AD7F3" opacity=".9"/>
+                    <circle class="bb" cx="40" cy="110" r="2.2" fill="#fff"/><circle class="bb" cx="58" cy="118" r="1.6" fill="#fff"/><circle class="bb" cx="48" cy="124" r="1.8" fill="#fff"/>
+                  </g>
+                </g>
+                <path d="M14 10 L22 128 Q23 134 30 134 L70 134 Q77 134 78 128 L86 10" fill="none" stroke="rgba(234,245,252,.8)" stroke-width="2.4" stroke-linejoin="round"/>
+                <line x1="12" y1="10" x2="88" y2="10" stroke="rgba(234,245,252,.8)" stroke-width="2.4" stroke-linecap="round"/>
+              </svg>
+              <p class="glass-cap" id="gCap">Your goal</p>
+            </div>
+          </div>
+          <div class="r-body">
+            <div class="bar"><span>Your Daily Goal</span><div class="t"><div class="f" id="bGoal"></div></div><span class="v" id="vGoal">0.0 L</span></div>
+            <div class="bar"><span>Current Intake</span><div class="t"><div class="f" id="bCurr"></div></div><span class="v" id="vCurr">Not set</span></div>
+            <div class="bar"><span>Completion Rate</span><div class="t"><div class="f" id="bPct"></div></div><span class="v" id="vPct">0%</span></div>
+            <p class="r-note" id="rCredit" hidden></p>
+            <div id="rStatus"></div>
+            <p class="r-disc"><b>Note:</b> This estimate is for general guidance for healthy individuals and is not medical advice. Needs rise with intense exercise, heat, illness, pregnancy or breastfeeding. If you have a kidney, heart or hormonal condition, follow your doctor&rsquo;s fluid plan.</p>
+          </div>
+        </div>
+      </div>
+    </aside>
+  </div>
+</section>
+<section class="sec">
+  <div class="wrap">
+    <div class="sec-h reveal"><div class="eyebrow reveal">How it works</div><h2>Four inputs, <span class="grad-ink">one honest number.</span></h2><p>Your goal starts from body weight and activity, then adjusts for you and your surroundings.</p></div>
+    <ol class="how4 reveal">
+      <li><b>Weight &amp; activity</b><span>30 to 45 ml per kilogram a day, rising with how active you are.</span></li>
+      <li><b>You</b><span>Small adjustments for sex and for age under 16 or 65 and over.</span></li>
+      <li><b>Climate</b><span>From 5% less in the cold to 20% more in hot, humid weather.</span></li>
+      <li><b>Other fluids</b><span>Tea, milk, juice and food earn a small allowance, capped at 30% of your goal.</span></li>
+    </ol>
+  </div>
+</section>
+<section class="sec alt">
+  <div class="wrap"><div class="cta reveal"><div><h2>Now let Aura measure it for you.</h2><p>FROST Aura weighs every sip from your bottle and nudges you toward your goal through the day.</p></div><div class="btns" style="margin:0"><a class="btn btn-ice" href="/prebook">Pre-book FROST Aura</a><a class="arrow" href="/how" style="color:#fff">Meet Aura</a></div></div></div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a href="/" aria-label="FROST Active home"><img src="/images/frost-wordmark.png" width="520" height="104" alt="FROST"></a>
+        <p>A Crowdiego Labs Pvt Ltd venture &middot; DPIIT-recognised startup, Bengaluru</p>
+        <a class="mail" href="mailto:info@frostactive.com">info@frostactive.com</a>
+        <div class="social"><a href="https://www.instagram.com/frost_active" target="_blank" rel="noopener" aria-label="FROST Active on Instagram"><svg viewBox="0 0 24 24"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 8.2a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zM17.3 5.5a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zM12 2.2c-2.7 0-3 0-4 .1C4.6 2.4 2.5 4.5 2.3 8c0 1-.1 1.3-.1 4s0 3 .1 4c.2 3.5 2.3 5.6 5.8 5.8 1 0 1.3.1 4 .1s3 0 4-.1c3.5-.2 5.6-2.3 5.8-5.8 0-1 .1-1.3.1-4s0-3-.1-4C21.7 4.5 19.6 2.4 16 2.3c-1 0-1.3-.1-4-.1zm0 1.8c2.6 0 2.9 0 4 .1 2.5.1 3.8 1.4 3.9 3.9.1 1 .1 1.4.1 4s0 2.9-.1 4c-.1 2.5-1.4 3.8-3.9 3.9-1 .1-1.4.1-4 .1s-2.9 0-4-.1c-2.5-.1-3.8-1.4-3.9-3.9-.1-1-.1-1.4-.1-4s0-2.9.1-4C4.2 5.5 5.5 4.2 8 4.1c1-.1 1.4-.1 4-.1z"/></svg></a><a href="https://www.linkedin.com/company/frost-active/" target="_blank" rel="noopener" aria-label="FROST Active on LinkedIn"><svg viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.1c.5-1 1.8-2 3.7-2 4 0 4.7 2.6 4.7 6V21h-4v-5.2c0-1.2 0-2.8-1.7-2.8s-2 1.3-2 2.7V21h-4z"/></svg></a><a href="https://www.youtube.com/@Frost_active" target="_blank" rel="noopener" aria-label="FROST Active on YouTube"><svg viewBox="0 0 24 24"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.7 15.1V8.9l5.8 3.1z"/></svg></a><a href="https://x.com/frostactive_07" target="_blank" rel="noopener" aria-label="FROST Active on X"><svg viewBox="0 0 24 24"><path d="M17.8 3h3.1l-6.8 7.7L22 21h-6.2l-4.9-6.4L5.3 21H2.2l7.3-8.3L1.9 3h6.4l4.4 5.8zm-1.1 16.2h1.7L7.4 4.7H5.6z"/></svg></a></div>
+      </div>
+      <div class="foot-links">
+        <div><h4>Product</h4><ul><li><a href="/how">FROST Aura</a></li><li><a href="/science">The Science</a></li><li><a href="/gallery">Gallery</a></li><li><a href="/waterintakecalculator">Water Intake Calculator</a></li><li><a href="https://habit.frostactive.com/" target="_blank" rel="noopener">Web App</a></li></ul></div>
+        <div><h4>Editions</h4><ul><li><a href="/teams">Corporates &amp; Teams</a></li><li><a href="/editions/students">Students</a></li><li><a href="/editions/seekers">Spiritual Seekers</a></li><li><a href="/editions/patients">Patients</a></li></ul></div>
+        <div><h4>Company</h4><ul><li><a href="/about">About</a></li><li><a href="/community">Community</a></li><li><a href="/contact">Contact</a></li><li><a href="/prebook">Pre-book</a></li></ul></div>
+        <div><h4>Legal</h4><ul><li><a href="/privacy">Privacy</a></li><li><a href="/terms">Terms</a></li><li><a href="/refund">Refunds</a></li><li><a href="/shipping">Shipping</a></li></ul></div>
+      </div>
+    </div>
+    <div class="foot-base"><div>&copy; <span id="year">2026</span> Crowdiego Labs Pvt Ltd &middot; Designed and engineered in Bengaluru</div><div class="tagline">DREAM &middot; DEVELOP &middot; DISRUPT</div></div>
+  </div>
+</footer>
+<script>
+(function(){
+  var menuBtn = document.getElementById('menuBtn'), mnav = document.getElementById('mnav');
+  menuBtn.addEventListener('click', function(){
+    var open = !mnav.classList.contains('open');
+    mnav.classList.toggle('open', open);
+    menuBtn.setAttribute('aria-expanded', String(open));
+    menuBtn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+  });
+  var els = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function(es){ es.forEach(function(e){ if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }); }, {rootMargin: '0px 0px -8% 0px'});
+    els.forEach(function(el){ io.observe(el); });
+  } else els.forEach(function(el){ el.classList.add('in'); });
+  /* table of contents: highlight the section in view */
+  var toc = document.querySelectorAll('.toc a');
+  if (toc.length && 'IntersectionObserver' in window) {
+    var map = {};
+    toc.forEach(function(a){ map[a.getAttribute('href').slice(1)] = a; });
+    var so = new IntersectionObserver(function(es){ es.forEach(function(e){ if (e.isIntersecting) { toc.forEach(function(a){ a.classList.remove('on'); }); if (map[e.target.id]) map[e.target.id].classList.add('on'); } }); }, {rootMargin: '-30% 0px -60% 0px'});
+    document.querySelectorAll('.prose section[id]').forEach(function(sct){ so.observe(sct); });
+  }
+  var y = document.getElementById('year'); if (y) y.textContent = String(new Date().getFullYear());
+})();
+
+(function () {
+  'use strict';
+  /* ---------- constants (business-logic spec, section 6.1) ---------- */
+  var ACTIVITY_MULTIPLIERS = { sedentary: 30, light: 33, moderate: 36, high: 40, extreme: 45 };
+  var CLIMATE_MULTIPLIER = { cold: 0.95, temperate: 1.0, hot: 1.15, humid: 1.2 };
+  var CHIP_FLUID_CREDIT = { tea: 0.2, coffee: 0.2, juice: 0.2, milk: 0.2, soda: 0.15, food: 0.4 };
+  var MIN_WATER_L = 1.3, MAX_WATER_L = 6.0;
+  var HYDRATION_REF = 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2908954/';
+  var GOOGLE_SHEET_WEBHOOK_URL = 'https://script.google.com/macros/s/AKfycbxpUB5xgTyC7J9Ou5bgPUi4G413VyPyyiqB5IjQAsRW-nkZN-fFXGNf3LjoIAgDznA9Sw/exec';
+  var MASTER_SHEET_WEBHOOK_URL = 'https://script.google.com/macros/s/AKfycbxqXNa5d1oYF9yiHJpsxtv6sdtV0KsdGUSg_2oSe--dHl4YIe7tPCYHZzeBsIojmqXt/exec';
+
+  /* ---------- validation (5) ---------- */
+  function validateEmail(e) { return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(e); }
+  function validateForm(formData) {
+    var newErrors = {};
+    var a = parseFloat(formData.age), w = parseFloat(formData.weight), h = parseFloat(formData.height);
+    if (!w || w < 20 || w > 300) newErrors.weight = true;
+    if (!a || a < 2 || a > 120) newErrors.age = true;
+    if (!h || h < 50 || h > 250) newErrors.height = true;
+    if (!validateEmail((formData.email || '').trim())) newErrors.email = true;
+    return newErrors;
+  }
+
+  /* ---------- height conversion (3) ---------- */
+  function toCentimetres(unit, cmValue, ftValue, inValue) {
+    if (unit === 'cm') return parseFloat(cmValue) || 0;
+    var ft = parseFloat(ftValue) || 0;
+    var inch = parseFloat(inValue) || 0;
+    return ft * 30.48 + inch * 2.54;
+  }
+
+  /* ---------- core calculation (6.2) ---------- */
+  function calculateWaterNeeded(formData) {
+    var w = parseFloat(formData.weight), a = parseFloat(formData.age);
+    if (!w || !a) return null;
+    var d = (w * (ACTIVITY_MULTIPLIERS[formData.activity] || 30)) / 1000;
+    if (formData.gender === 'female') d *= 0.95;
+    if (formData.climate && CLIMATE_MULTIPLIER[formData.climate] !== undefined) d *= CLIMATE_MULTIPLIER[formData.climate];
+    if (a < 16) d *= 1.05; else if (a >= 65) d *= 0.97;
+    var baseTotal = d;
+    var credit = 0;
+    if (Array.isArray(formData.chips)) credit = formData.chips.reduce(function (s, c) { return s + (CHIP_FLUID_CREDIT[c] || 0); }, 0);
+    credit = Math.min(credit, baseTotal * 0.3, 1.0);
+    d = Math.max(baseTotal - credit, baseTotal * 0.7);
+    d = Math.max(MIN_WATER_L, Math.min(MAX_WATER_L, d));
+    var rounded = Math.round(d * 10) / 10;
+    var glasses = Math.round(rounded / 0.25);
+    return { totalNeeded: rounded, glasses: glasses, rawValue: d, baseTotal: Math.round(baseTotal * 10) / 10, creditApplied: Math.round(credit * 10) / 10 };
+  }
+
+  /* ---------- hydration status (8) ---------- */
+  function getHydrationStatus(current, target) {
+    var ratio = target > 0 ? current / target : 0;
+    if (current >= 4 && (current >= target * 1.8 || current >= target + 2.5)) {
+      return { level: 'More Than You Need', statusClass: 'over', icon: '🌊',
+        message: "You're drinking noticeably more than your body needs for your size, activity and climate. For most healthy people the body simply passes the excess, but consistently very high intake gives no extra benefit — and your kidneys clear only about 0.8–1 L per hour, so it's best to spread water through the day rather than in large bursts. If you've deliberately increased intake on medical advice, keep following that.",
+        diseases: [], ref: HYDRATION_REF };
+    }
+    if (ratio >= 0.9) {
+      return { level: 'Optimal Hydration', statusClass: 'optimal', icon: '✅',
+        message: "You're well hydrated for your profile. The simplest day-to-day check is urine colour — pale straw means you're on track. Keep it up.",
+        diseases: [], ref: HYDRATION_REF };
+    }
+    if (ratio >= 0.7) {
+      return { level: 'On Track', statusClass: 'good', icon: '👍',
+        message: "You're close to your target. Remember that roughly 20% of your daily water also comes from food, so you're in a healthy range — adding a glass or two will tip you into optimal.",
+        diseases: [], ref: HYDRATION_REF };
+    }
+    if (ratio >= 0.5) {
+      return { level: 'Mildly Below Target', statusClass: 'warn', icon: '⚠️',
+        message: "You're drinking a bit less than your body needs. Even mild shortfalls are commonly linked to:",
+        diseases: ['Headaches and afternoon fatigue', 'Reduced focus and alertness', 'Sluggish digestion and constipation'], ref: HYDRATION_REF };
+    }
+    return { level: 'Well Below Target', statusClass: 'warn', icon: '⚠️',
+      message: 'Your intake is well under what your body needs. Sustained low intake is associated with:',
+      diseases: ['Persistent fatigue and brain fog', 'Higher risk of kidney stones', 'Urinary tract infections (UTIs)', 'Reduced physical and cognitive performance'], ref: HYDRATION_REF };
+  }
+
+  /* ---------- Google Sheet integrations (10) ---------- */
+  function sendDataToGoogleSheet(payload) {
+    try {
+      fetch(GOOGLE_SHEET_WEBHOOK_URL, { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(payload) })
+        .catch(function (err) { console.error('Error sending to Google Sheet:', err); });
+    } catch (err) { console.error('Error sending to Google Sheet:', err); }
+  }
+  function sendEmailToMasterSheet(email, source) {
+    try {
+      var body = new URLSearchParams();
+      body.append('email', email);
+      body.append('source', source);
+      fetch(MASTER_SHEET_WEBHOOK_URL, { method: 'POST', body: body })
+        .catch(function (err) { console.error('Error sending to Master Sheet:', err); });
+    } catch (err) { console.error('Error sending to Master Sheet:', err); }
+  }
+
+  /* ---------- UI ---------- */
+  var $ = function (id) { return document.getElementById(id); };
+  var chips = [];                                   // kept in click order, as in the original
+  document.querySelectorAll('input[name="chips"]').forEach(function (cb) {
+    cb.addEventListener('change', function () {
+      if (cb.checked) { if (chips.indexOf(cb.value) < 0) chips.push(cb.value); }
+      else chips = chips.filter(function (v) { return v !== cb.value; });
+    });
+  });
+  function radio(name) { var r = document.querySelector('input[name="' + name + '"]:checked'); return r ? r.value : ''; }
+
+  function syncUnit() {
+    var cm = radio('heightUnit') === 'cm';
+    $('hCm').hidden = !cm; $('hFeet').hidden = cm;
+  }
+  document.querySelectorAll('input[name="heightUnit"]').forEach(function (r) { r.addEventListener('change', syncUnit); });
+  syncUnit();
+
+  var FIELD = { age: ['fAge', ['age']], weight: ['fWeight', ['weight']], height: ['fHeight', ['heightFt', 'heightIn', 'heightCm']], email: ['fEmail', ['email']] };
+  function showErrors(errs) {
+    Object.keys(FIELD).forEach(function (k) {
+      var on = !!errs[k];
+      $(FIELD[k][0]).classList.toggle('has-err', on);
+      FIELD[k][1].forEach(function (id) { if (on) $(id).setAttribute('aria-invalid', 'true'); else $(id).removeAttribute('aria-invalid'); });
+    });
+  }
+  /* clear a field's error as soon as the user edits it (UI only) */
+  Object.keys(FIELD).forEach(function (k) {
+    FIELD[k][1].forEach(function (id) {
+      $(id).addEventListener('input', function () {
+        $(FIELD[k][0]).classList.remove('has-err');
+        FIELD[k][1].forEach(function (j) { $(j).removeAttribute('aria-invalid'); });
+      });
+    });
+  });
+
+  var STATUS_BAR = { optimal: '#2e7d32', good: '#2e7d32', over: '#e0a008', warn: '#e53935' };
+  var STATUS_TEXT = { optimal: '#2e7d32', good: '#2e7d32', over: '#8a5a00', warn: '#c62828' };   /* darker shades keep the value text at WCAG AA */
+  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+
+  var timers = [];
+  function renderEmpty(isError) {
+    $('rLive').hidden = true; $('rEmpty').hidden = false; $('wicRes').classList.remove('live');
+    $('rEmpty').classList.toggle('err', !!isError);
+    $('rEmptyMsg').textContent = isError ? 'Please fill in the required fields (marked *) correctly.' : 'Fill in the fields above and hit Calculate';
+  }
+  function renderResult(res) {
+    var bc = res.status ? (STATUS_BAR[res.status.statusClass] || STATUS_BAR.warn) : 'var(--blue)';
+    var tc = res.status ? (STATUS_TEXT[res.status.statusClass] || STATUS_TEXT.warn) : 'var(--ink)';
+    $('rEmpty').hidden = true; $('rLive').hidden = false; $('wicRes').classList.add('live');
+    $('rNum').textContent = res.r.toFixed(1);
+    $('rGl').textContent = res.gl;
+    $('vGoal').textContent = res.r.toFixed(1) + ' L';
+    $('vCurr').textContent = res.cu > 0 ? res.cu.toFixed(1) + ' L' : 'Not set';
+    $('vCurr').style.color = res.cu > 0 ? tc : 'var(--mut)';
+    $('vPct').textContent = res.pct + '%';
+    $('bCurr').style.background = bc;
+    /* progress animation: reset to 0, then fill after 80 ms */
+    ['bGoal', 'bCurr', 'bPct'].forEach(function (id) { $(id).style.width = '0%'; });
+    var fill = res.cu > 0 ? Math.min(100, res.pct) : 100;
+    $('gLvl').style.transform = 'translateY(124px)';
+    $('gCap').textContent = res.cu > 0 ? 'You, today' : 'Your goal';
+    timers.forEach(clearTimeout); timers = [];
+    timers.push(setTimeout(function () {
+      var barWidth = Math.min(100, res.pct);
+      $('bGoal').style.width = '100%';
+      $('bCurr').style.width = barWidth + '%';
+      $('bPct').style.width = Math.min(100, res.pct) + '%';
+      $('gLvl').style.transform = 'translateY(' + (124 - 118 * fill / 100) + 'px)';
+    }, 80));
+    var note = $('rCredit');
+    if (res.creditApplied > 0) {
+      note.hidden = false;
+      note.innerHTML = 'Your goal includes a small allowance — about <strong>' + res.creditApplied.toFixed(1) + ' L</strong> of your fluids come from the other sources you selected (before that, your raw requirement was ~' + res.baseTotal.toFixed(1) + ' L).';
+    } else { note.hidden = true; note.textContent = ''; }
+    var s = res.status, h;
+    if (!s) {
+      h = '<div class="st track"><p class="st-h"><i aria-hidden="true">💧</i>Track Your Intake</p><p>Your body needs approximately <strong>' + res.r.toFixed(1) + ' L/day</strong>. Pick your current daily water intake above to see how you compare and get personalised guidance.</p></div>';
+    } else {
+      h = '<div class="st ' + esc(s.statusClass) + '"><p class="st-h"><i aria-hidden="true">' + s.icon + '</i>' + esc(s.level) + '</p><p>' + esc(s.message) + '</p>' +
+          (s.diseases.length ? '<ul>' + s.diseases.map(function (d) { return '<li>' + esc(d) + '</li>'; }).join('') + '</ul>' : '') +
+          '<a href="' + s.ref + '" target="_blank" rel="noopener">Read the research</a></div>';
+    }
+    $('rStatus').innerHTML = h;
+    timers.push(setTimeout(function () { $('wicRes').scrollIntoView({ behavior: 'smooth', block: 'nearest' }); }, 100));
+  }
+
+  /* ---------- calculate (flow, section 1) ---------- */
+  function calculate() {
+    var heightUnit = radio('heightUnit');
+    var cm = toCentimetres(heightUnit, $('heightCm').value, $('heightFt').value, $('heightIn').value);
+    var email = $('email').value;
+    var curr = $('curr').value;
+    var formData = {
+      gender: radio('gender'),
+      age: $('age').value,
+      weight: $('weight').value,
+      height: cm,
+      activity: radio('activity'),
+      climate: $('climate').value,
+      email: email,
+      chips: chips.slice(),
+      currIntake: curr,
+      timestamp: new Date().toISOString()
+    };
+    var newErrors = validateForm(formData);
+    showErrors(newErrors);
+    if (Object.keys(newErrors).length > 0) {
+      renderEmpty(true);
+      var first = ['age', 'weight', 'height', 'email'].filter(function (k) { return newErrors[k]; })[0];
+      var target = first === 'height' ? (heightUnit === 'cm' ? 'heightCm' : 'heightFt') : first;
+      $(target).focus();
+      return;
+    }
+    var calcResult = calculateWaterNeeded(formData);
+    if (!calcResult) { renderEmpty(true); return; }
+    var cu = parseFloat(curr) || 0;
+    var pct = cu > 0 ? Math.round((cu / calcResult.totalNeeded) * 100) : 0;
+    var status = cu > 0 ? getHydrationStatus(cu, calcResult.totalNeeded) : null;
+    var finalResult = { r: calcResult.totalNeeded, gl: calcResult.glasses, cu: cu, pct: pct, baseTotal: calcResult.baseTotal, creditApplied: calcResult.creditApplied, status: status, error: false };
+    renderResult(finalResult);
+    sendDataToGoogleSheet(Object.assign({}, formData, { result: finalResult }));
+    sendEmailToMasterSheet(email, 'Water Intake Calculator');
+  }
+  $('calcBtn').addEventListener('click', calculate);
+
+  /* test hook: exposes the pure functions for automated checks only */
+  window.__wic = { calculateWaterNeeded: calculateWaterNeeded, getHydrationStatus: getHydrationStatus, validateForm: validateForm, toCentimetres: toCentimetres };
+})();
+</script>
+<div class="consent" id="consent" role="region" aria-label="Cookie consent" hidden>
+  <p>We use analytics cookies to understand how this page is used. <a href="/privacy">Privacy policy</a></p>
+  <div class="consent-btns"><button type="button" class="consent-no" id="consentNo">Decline</button><button type="button" class="consent-yes" id="consentYes">Accept</button></div>
+</div>
+<script>
+/* Consent-gated Google Analytics 4. Uses the same "cookiesAccepted" key as the main frostactive.com site. */
+(function(){
+  var GA_ID = 'G-99JHLLHHSR';
+  var box = document.getElementById('consent');
+  function store(k, v){ try { localStorage.setItem(k, v); } catch (e) {} }
+  function read(k){ try { return localStorage.getItem(k); } catch (e) { return null; } }
+  function loadGA(){
+    if (window.gtag) return;
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function(){ window.dataLayer.push(arguments); };
+    window.gtag('js', new Date());
+    window.gtag('config', GA_ID, {anonymize_ip: true});
+    var sc = document.createElement('script'); sc.async = true; sc.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;
+    document.head.appendChild(sc);
+  }
+  if (read('cookiesAccepted')) { loadGA(); return; }
+  if (read('cookiesDeclined')) return;
+  box.hidden = false;
+  requestAnimationFrame(function(){ box.classList.add('in'); });
+  function close(){ box.classList.remove('in'); setTimeout(function(){ box.hidden = true; }, 350); }
+  document.getElementById('consentYes').addEventListener('click', function(){ store('cookiesAccepted', 'true'); close(); loadGA(); });
+  document.getElementById('consentNo').addEventListener('click', function(){ store('cookiesDeclined', 'true'); close(); });
+})();
+</script>
+
+</body>
+</html>
