@@ -177,7 +177,7 @@ const handleSubscribe = async (e) => {
               </li>
               <li className="flex items-center justify-center md:justify-start gap-2">
                 <img src="/images/location.png" alt="Location" className="h-5 w-5 h-5 w-5 relative sm:left-0 md:left-0 lg:left-0 left-12 sm:bottom-0 md:bottom-0 lg:bottom-0 bottom-2" />
-                <span>131 Continental Dr, Suite 305, Newark, DE 19713, United States</span>
+                <span>Office No. 204, Surya Prema Building, Doddakallasandra, Bengaluru, Karnataka 560062, India</span>
               </li>
             </ul>
           </div>
