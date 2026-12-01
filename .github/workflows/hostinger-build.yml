@@ -1,0 +1,54 @@
+# Builds the Hostinger public_html folder on every push and publishes it:
+#   - to the `hostinger` branch (contents = public_html, ready for Hostinger's Git deployment)
+#   - as a downloadable zip on the Actions run (Artifacts: frostactive-public_html)
+name: Hostinger build
+
+on:
+  push:
+    branches: [main, launch/aura-static-pages]
+    paths-ignore: ['**.md']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: hostinger-build
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - name: Install
+        run: npm ci
+
+      - name: Build for Hostinger
+        run: npm run build:hostinger
+
+      - name: Upload zip
+        uses: actions/upload-artifact@v4
+        with:
+          name: frostactive-public_html
+          path: build/frostactive-public_html.zip
+          retention-days: 30
+
+      - name: Publish to the hostinger branch
+        env:
+          TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          cd build/public_html
+          git init -q -b hostinger
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Hostinger build from ${GITHUB_REF_NAME} @ ${GITHUB_SHA::7}"
+          git push -q --force "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" hostinger
+          echo "Published ${GITHUB_SHA::7} to the hostinger branch" >> "$GITHUB_STEP_SUMMARY"
