@@ -13,7 +13,6 @@ import GoogleTranslate from './components/GoogleTranslate';
 
 
 
-import OrderPage from '@/pages/OrderPage'; 
 import Blogs from '@/pages/Blogs';
 import BlogsPage1 from '@/pages/BlogsPage1'; 
 import BlogsPage2 from '@/pages/BlogsPage2'; 
@@ -29,13 +28,10 @@ import usePageTracking from './usePageTracking';
 
 import LanguageSelector from './components/LanguageSelector';
 
-import PrivacyPage from './pages/PrivacyPage';
-import TermsPage from './pages/TermsPage';
+import StaticRedirect from './components/StaticRedirect';
 
 import CookieConsent from "./components/CookieConsent";
 
-import PreOrderPage from './pages/PreOrderPage';
-import ReservePage from './pages/ReservePage';
 import NoThanksPage from './pages/NoThanksPage';
 
 import EmailPopup from "./components/EmailPopup";
@@ -71,7 +67,7 @@ function App() {
           <Route path="/register" element={<RegisterPage />} />
           
 
-          <Route path="/order" element={<OrderPage />} />
+          <Route path="/order" element={<StaticRedirect to="/prebook" />} />
            <Route path="/getin" element={<GetInTouch />} />
         
           <Route path="/blogs" element={<Blogs />} />
@@ -83,11 +79,14 @@ function App() {
 
             <Route path="/community" element={<CommunityPage />} />
             <Route path="/invest" element={<Investor />} />
-            <Route path="/privacy" element={<PrivacyPage />} />
-            <Route path="/terms" element={<TermsPage />} />
-            <Route path="/prelaunch" element={<PreOrderPage />} />
-            <Route path="/reserve" element={<ReservePage />} />
+            <Route path="/privacy" element={<StaticRedirect to="/privacy" />} />
+            <Route path="/terms" element={<StaticRedirect to="/terms" />} />
+            <Route path="/prelaunch" element={<StaticRedirect to="/prebook" />} />
+            <Route path="/reserve" element={<StaticRedirect to="/prebook" />} />
             <Route path="/questions" element={<NoThanksPage />} />
+            {['/how', '/prebook', '/shipping', '/refund'].map((p) => (
+              <Route key={p} path={p} element={<StaticRedirect to={p} />} />
+            ))}
             <Route path="/waterintakecalculator" element={<WaterIntakeCalculator />} />
             <Route path="/sessions" element={<SessionsPage />} />
             <Route path="/sessions/pause-to-perform" element={<PausetoPerformSessionPage />} />

@@ -156,8 +156,8 @@ const handleSubscribe = async (e) => {
               <li><Link to="https://app.frostactive.com" className="text-sm text-[#021637] hover:text-blue-700 font-[Roboto]">Web App</Link></li>
               <li><Link to="/blogs" className="text-sm text-[#021637] hover:text-blue-700 font-[Roboto]">Blogs</Link></li>
               <li><Link to="/invest" className="text-sm text-[#021637] hover:text-blue-700 font-[Roboto]">Invest</Link></li>
-                <li><Link to="/privacy" className="text-sm text-[#021637] hover:text-blue-700 font-[Roboto]">Privacy Policy</Link></li>
-              <li><Link to="/terms" className="text-sm text-[#021637] hover:text-blue-700 font-[Roboto]">Terms & Conditions</Link></li>
+                <li><a href="/privacy" className="text-sm text-[#021637] hover:text-blue-700 font-[Roboto]">Privacy Policy</a></li>
+              <li><a href="/terms" className="text-sm text-[#021637] hover:text-blue-700 font-[Roboto]">Terms & Conditions</a></li>
             </ul>
           </div>
 

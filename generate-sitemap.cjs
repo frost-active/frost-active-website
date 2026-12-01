@@ -6,7 +6,8 @@ const today = new Date().toISOString().split('T')[0]; // Format: YYYY-MM-DD
 
 const routes = [
   '/',
-  '/order',
+  '/how',
+  '/prebook',
   '/about',
   '/blogs',
   '/blogs2',
@@ -15,7 +16,11 @@ const routes = [
   '/about',
   '/djangel',
   '/community',
-  '/invest'
+  '/invest',
+  '/shipping',
+  '/refund',
+  '/terms',
+  '/privacy'
 ];
 
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
