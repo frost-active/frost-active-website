@@ -5,7 +5,7 @@
   /editions/students  ·  /editions/seekers  ·  /editions/patients  ·  /waterintakecalculator
   /community  ·  /about  ·  /contact  ·  /privacy  ·  /terms  ·  /refund  ·  /shipping
   App: https://habit.frostactive.com/ (separate host)
-  Assets: images/frost-wordmark.png, images/aura-office-desk.webp, images/aura-closeup.webp, images/aura-steel-desk.webp
+  Assets: /images/frost-wordmark.png, /images/aura-office-desk.webp, /images/aura-closeup.webp, /images/aura-steel-desk.webp
 -->
 <html lang="en">
 <head>
@@ -29,7 +29,7 @@
 <meta name="twitter:description" content="A quiet object for a well-kept day. Aura weighs every sip, cues the habits that matter, and answers with a look.">
 <meta name="twitter:image" content="https://frostactive.com/images/og-aura-1200x630.jpg">
 <link rel="icon" type="image/svg+xml" href='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><circle cx="32" cy="32" r="26" fill="none" stroke="%233A9ED7" stroke-width="8"/><path d="M14 38 Q22 30 28 36 Q32 26 36 36 Q42 30 50 38" fill="none" stroke="%233A9ED7" stroke-width="6" stroke-linecap="round"/></svg>'>
-<link rel="preload" as="image" href="images/aura-hero-poster.webp">
+<link rel="preload" as="image" href="/images/aura-hero-poster.webp">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Syne:wght@500;600;700;800&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
@@ -683,7 +683,7 @@ footer{background:var(--night);border-top:1px solid var(--line-d);padding:clamp(
 #idea .pillars{margin-top:clamp(28px,6vh,64px)}
 
 /* ===== hero film: vertical product shorts ===== */
-.hero-amb{position:absolute;inset:0;z-index:0;background:url("images/aura-hero-poster.webp") 78% 50%/cover no-repeat;filter:blur(70px) saturate(1.1) brightness(.45);opacity:.6;pointer-events:none}
+.hero-amb{position:absolute;inset:0;z-index:0;background:url("/images/aura-hero-poster.webp") 78% 50%/cover no-repeat;filter:blur(70px) saturate(1.1) brightness(.45);opacity:.6;pointer-events:none}
 .hero-media,.hero.has-video .hero-media{top:calc(var(--nav) + clamp(14px,3vh,32px));bottom:clamp(18px,4.4vh,48px);right:max(28px,calc((100vw - 1200px)/2 + 28px));left:auto;width:auto;height:auto;aspect-ratio:480/788;
   border-radius:28px;border:1px solid rgba(191,230,248,.18);box-shadow:0 50px 100px rgba(0,0,0,.55),0 0 0 1px rgba(0,0,0,.4);-webkit-mask-image:none;mask-image:none}
 .hero-scrim,.hero.has-video .hero-scrim{background:linear-gradient(180deg,rgba(6,15,22,0) 70%,rgba(6,15,22,.35) 100%)}
@@ -1327,7 +1327,7 @@ html[data-slide="faq"] .counter{opacity:0}
 
 <nav class="gnav" aria-label="Main">
   <div class="wrap gnav-inner">
-    <a class="logo" href="/" aria-label="FROST Active home"><img src="images/frost-wordmark.png" width="520" height="104" alt="FROST"></a>
+    <a class="logo" href="/" aria-label="FROST Active home"><img src="/images/frost-wordmark.png" width="520" height="104" alt="FROST"></a>
     <div class="gnav-links">
       <a href="/how" aria-current="page">FROST Aura</a>
       <a href="#editions">Editions</a>
@@ -1363,12 +1363,12 @@ html[data-slide="faq"] .counter{opacity:0}
   <div class="hero-amb" aria-hidden="true"></div>
   <div class="hero-media" aria-hidden="true">
     <div class="hs" id="heroSlides">
-      <img class="on" src="images/aura-hero-poster.webp" width="480" height="788" fetchpriority="high" alt="">
+      <img class="on" src="/images/aura-hero-poster.webp" width="480" height="788" fetchpriority="high" alt="">
     </div>
-    <video id="heroVideo" muted loop playsinline preload="none" poster="images/aura-hero-poster.webp"
+    <video id="heroVideo" muted loop playsinline preload="none" poster="/images/aura-hero-poster.webp"
       data-cues="0,8,15,21"
-      data-desktop="video/aura-hero.av1.mp4|video/mp4; codecs=av01.0.04M.08,video/aura-hero.vp9.webm|video/webm; codecs=vp9,video/aura-hero.h264.mp4|video/mp4"
-      data-mobile="video/aura-hero.av1.mp4|video/mp4; codecs=av01.0.04M.08,video/aura-hero.vp9.webm|video/webm; codecs=vp9,video/aura-hero.h264.mp4|video/mp4"></video>
+      data-desktop="/video/aura-hero.av1.mp4|video/mp4; codecs=av01.0.04M.08,/video/aura-hero.vp9.webm|video/webm; codecs=vp9,/video/aura-hero.h264.mp4|video/mp4"
+      data-mobile="/video/aura-hero.av1.mp4|video/mp4; codecs=av01.0.04M.08,/video/aura-hero.vp9.webm|video/webm; codecs=vp9,/video/aura-hero.h264.mp4|video/mp4"></video>
     <div class="hero-scrim"></div>
   </div>
   <div class="wrap">
@@ -1526,7 +1526,7 @@ html[data-slide="faq"] .counter{opacity:0}
       <p class="day-hint xv-hint" aria-hidden="true"><i></i><span id="xvHint">Scroll to see what&rsquo;s inside</span></p>
     </div>
     <figure class="xv-stage" id="xvStage" data-step="0" aria-label="FROST Aura, shown part by part from its production CAD">
-      <img class="xv-poster" id="xvPoster" src="images/aura-xv-0.webp" width="1000" height="900" alt="FROST Aura dock, assembled" decoding="async">
+      <img class="xv-poster" id="xvPoster" src="/images/aura-xv-0.webp" width="1000" height="900" alt="FROST Aura dock, assembled" decoding="async">
       <canvas class="xv-canvas" id="xvCanvas" aria-hidden="true"></canvas>
       <svg class="xv-lead" aria-hidden="true"><line id="xvLead" x1="0" y1="0" x2="0" y2="0"/><circle id="xvDot" r="3.5" cx="0" cy="0"/></svg>
       <span class="xv-corner a" aria-hidden="true"></span><span class="xv-corner b" aria-hidden="true"></span><span class="xv-corner c" aria-hidden="true"></span><span class="xv-corner d" aria-hidden="true"></span>
@@ -1692,7 +1692,7 @@ html[data-slide="faq"] .counter{opacity:0}
       </div>
       <figure class="buy-dev" aria-hidden="true">
         <span class="buy-ring"></span><span class="buy-ring r2"></span>
-        <img src="images/aura-xv-0.webp" width="1000" height="900" alt="" loading="lazy" decoding="async">
+        <img src="/images/aura-xv-0.webp" width="1000" height="900" alt="" loading="lazy" decoding="async">
       </figure>
     </div>
   </div>
@@ -1734,7 +1734,7 @@ html[data-slide="faq"] .counter{opacity:0}
     <div class="wrap">
       <div class="foot-grid">
         <div class="foot-brand">
-          <a href="/" aria-label="FROST Active home"><img src="images/frost-wordmark.png" width="520" height="104" alt="FROST"></a>
+          <a href="/" aria-label="FROST Active home"><img src="/images/frost-wordmark.png" width="520" height="104" alt="FROST"></a>
           <p>A Crowdiego Labs Pvt Ltd venture &middot; DPIIT-recognised startup, Bengaluru</p>
           <a class="mail" href="mailto:info@frostactive.com">info@frostactive.com</a>
           <div class="social">
@@ -2318,7 +2318,7 @@ html[data-slide="faq"] .counter{opacity:0}
     ['Weight sensor cap', 'Carries your bottle onto the load cell that measures every sip.'],
     ['Lower housing', 'The base enclosure and its mounting features.']
   ];
-  var XV_POSTERS = ['images/aura-xv-0.webp', 'images/aura-xv-1.webp', 'images/aura-xv-2.webp', 'images/aura-xv-0.webp'];
+  var XV_POSTERS = ['/images/aura-xv-0.webp', '/images/aura-xv-1.webp', '/images/aura-xv-2.webp', '/images/aura-xv-0.webp'];
   var XV_PHASE = ['Assembled', 'Exploded', 'Skeleton', 'Ready'];
   var XV_HINT = ['to see what’s inside', 'for the skeleton view', 'to put it back together'];
   var XV = xvSteps.length, xvIdx = 0, xvHl = 1, xvCycle = null, xvHold = 0, xvCtl = null, xvLoading = false, xvActive = false;
@@ -2387,7 +2387,7 @@ html[data-slide="faq"] .counter{opacity:0}
     var probe = document.createElement('canvas');
     var gl = null; try { gl = probe.getContext('webgl2') || probe.getContext('webgl'); } catch (e) {}
     if (!gl || typeof ResizeObserver === 'undefined') return;
-    Promise.all([import('./js/aura-xv.js'), import('./models/aura-model.js')]).then(function(m){
+    Promise.all([import('/js/aura-xv.js'), import('/models/aura-model.js')]).then(function(m){
       return m[0].mount({ canvas: xvCanvas, model: m[1], reduceMotion: reduceMotion, onFrame: onXvFrame });
     }).then(function(ctl){
       xvCtl = ctl; xvShift(); window.addEventListener('resize', xvShift); ctl.jump(xvIdx); ctl.setHL(xvIdx === 1 || xvIdx === 2 ? xvHl : -1);
