@@ -176,9 +176,8 @@ footer::before{content:"";position:absolute;left:0;right:0;top:0;height:1px;back
 .pb h1{font-family:var(--d);font-weight:600;font-size:clamp(40px,6vw,78px);line-height:1;letter-spacing:-.035em;color:#fff;margin-top:16px}
 .pb-price{margin-top:clamp(14px,2.6vh,24px);font-family:var(--d);font-weight:500;font-size:clamp(44px,6vw,72px);line-height:1;letter-spacing:-.035em;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
 .pb-note{margin-top:10px;font-size:14px;color:var(--txt-d2)}
-.pb-dev{position:relative;margin:clamp(8px,2vh,20px) 0 0;max-width:520px}
-.pb-dev img{width:100%;height:auto;scale:1.15;filter:drop-shadow(0 40px 40px rgba(0,0,0,.45));animation:pbFloat 7s ease-in-out infinite}
-@keyframes pbFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+.pb-dev{position:relative;margin:clamp(18px,3vh,28px) 0 16px;max-width:520px}
+.pb-dev img{width:100%;height:auto;border-radius:16px;filter:drop-shadow(0 40px 40px rgba(0,0,0,.45))}
 .pb-inc{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
 .pb-inc li{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;border:1px solid var(--line-d);background:rgba(191,230,248,.05);font-size:13px;color:#EAF5FC}
 .pb-inc li::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--mint);box-shadow:0 0 8px rgba(93,202,165,.8)}
@@ -188,9 +187,23 @@ footer::before{content:"";position:absolute;left:0;right:0;top:0;height:1px;back
 .fld{margin-top:16px}
 .fld label{display:block;font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--ink);margin-bottom:7px}
 .fld label small{font-weight:400;letter-spacing:.04em;text-transform:none;color:var(--mut)}
-.fld input,.fld select{width:100%;padding:13px 16px;border-radius:14px;border:1.5px solid var(--line);background:var(--porcelain);font-size:15px;color:var(--ink);transition:border-color .2s,background .2s}
-.fld input:focus,.fld select:focus{outline:none;border-color:var(--blue);background:#fff}
-.fld input[aria-invalid="true"],.fld select[aria-invalid="true"]{border-color:#C0392B;background:#FDF3F2}
+.fld input,.fld select,.fld textarea{width:100%;padding:13px 16px;border-radius:14px;border:1.5px solid var(--line);background:var(--porcelain);font-size:15px;color:var(--ink);transition:border-color .2s,background .2s}
+.fld input:focus,.fld select:focus,.fld textarea:focus{outline:none;border-color:var(--blue);background:#fff}
+.fld input[aria-invalid="true"],.fld select[aria-invalid="true"],.fld textarea[aria-invalid="true"]{border-color:#C0392B;background:#FDF3F2}
+.fld textarea{min-height:96px;resize:vertical}
+.phone-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px}
+.country-picker{position:relative;min-width:0}
+.country-picker>input[type="text"]{padding:13px 34px 13px 42px;text-overflow:ellipsis}
+.country-picker-flag{position:absolute;left:13px;top:50%;z-index:1;transform:translateY(-50%);width:22px;height:16px;pointer-events:none}
+.country-flag{display:inline-flex;align-items:center;justify-content:center;width:22px;height:16px;flex:none;overflow:hidden;border-radius:2px}
+.country-flag img{display:block;width:22px;height:16px;object-fit:cover}
+.country-flag-fallback{font-size:10px;font-weight:700;letter-spacing:-.04em;color:var(--mut);background:var(--porcelain)}
+.country-picker::after{content:"";position:absolute;right:14px;top:18px;width:7px;height:7px;border-right:1.5px solid var(--mut);border-bottom:1.5px solid var(--mut);transform:rotate(45deg);pointer-events:none}
+.country-picker-list{position:absolute;top:calc(100% + 6px);left:0;right:0;z-index:30;max-height:250px;overflow-y:auto;list-style:none;border:1px solid var(--line);border-radius:14px;background:#fff;box-shadow:0 16px 36px rgba(11,24,32,.18);padding:5px}
+.country-picker-list[hidden]{display:none}
+.country-picker-list [role="option"]{display:flex;align-items:center;gap:10px;padding:9px 10px;border-radius:9px;font-size:13.5px;line-height:1.35;color:var(--ink);cursor:pointer}
+.country-picker-list [role="option"]:hover,.country-picker-list [role="option"].active{background:var(--frost)}
+.country-picker-list [role="option"][aria-disabled="true"]{color:var(--mut);cursor:default}
 .row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .qty{display:flex;align-items:center;border:1.5px solid var(--line);border-radius:14px;background:var(--porcelain);overflow:hidden}
 .qty button{width:46px;height:48px;border:0;background:none;font-size:20px;color:var(--ink);cursor:pointer}
@@ -230,8 +243,8 @@ footer::before{content:"";position:absolute;left:0;right:0;top:0;height:1px;back
 .mini-faq details[open] summary::after{transform:rotate(0)}
 .mini-faq p{padding:0 0 18px;font-size:15px;font-weight:300}
 .mini-faq a{color:var(--blue-deep);text-decoration:underline;text-underline-offset:3px}
-@media(max-width:900px){.pb-grid{grid-template-columns:1fr;gap:20px}.pb-copy{display:contents}.pb-copy>*:not(.pb-dev):not(.pb-inc){order:1}.pb-card{order:2}.pb-dev{order:3;max-width:280px;margin:0 auto}.pb-inc{order:4;justify-content:center}.steps3{grid-template-columns:1fr}}
-@media(max-width:480px){.row2{grid-template-columns:1fr}}
+@media(max-width:900px){.pb-grid{grid-template-columns:1fr;gap:20px}.pb-copy{display:contents}.pb-copy>*:not(.pb-dev):not(.pb-inc){order:1}.pb-card{order:2}.pb-dev{order:3;max-width:280px;margin:clamp(18px,3vh,28px) auto 16px}.pb-inc{order:4;justify-content:center}.steps3{grid-template-columns:1fr}}
+@media(max-width:480px){.row2{grid-template-columns:1fr}.phone-row{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr)}.country-picker>input[type="text"]{padding-left:38px;padding-right:28px;font-size:14px}.country-picker-flag{left:10px}}
 </style>
 </head>
 <body>
@@ -255,7 +268,7 @@ footer::before{content:"";position:absolute;left:0;right:0;top:0;height:1px;back
       <h1 class="reveal">Reserve your <span class="grad">Aura.</span></h1>
       <div class="pb-price reveal">₹12,000</div>
       <p class="pb-note reveal">Inclusive of GST. Free shipping across India.</p>
-      <figure class="pb-dev reveal" aria-hidden="true"><img src="/images/aura-xv-0.webp" width="1000" height="900" alt="" decoding="async"></figure>
+      <figure class="pb-dev reveal" aria-hidden="true"><img src="/images/frostdevice.png" width="1000" height="900" alt="" decoding="async"></figure>
       <ul class="pb-inc reveal" aria-label="In the box">
         <li>Aura dock</li><li>USB-C cable</li><li>Quick-start card</li><li>Stickers</li>
       </ul>
@@ -266,10 +279,23 @@ footer::before{content:"";position:absolute;left:0;right:0;top:0;height:1px;back
         <p class="sub">No payment today. First batch ships February 2027.</p>
         <div class="fld"><label for="pbName">Full name</label><input id="pbName" name="name" autocomplete="name" required></div>
         <div class="fld"><label for="pbEmail">Email</label><input id="pbEmail" name="email" type="email" autocomplete="email" required></div>
-        <div class="row2">
-          <div class="fld"><label for="pbPhone">Mobile <small>(for delivery)</small></label><input id="pbPhone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+91" required></div>
-          <div class="fld"><label for="pbCity">City</label><input id="pbCity" name="city" autocomplete="address-level2" required></div>
-        </div>
+        <div class="fld"><label for="pbPhone">Mobile <small>(for delivery)</small></label><div class="phone-row">
+          <div class="country-picker">
+            <span class="country-picker-flag" id="pbPhoneCountryFlag" aria-hidden="true"></span>
+            <input id="pbPhoneCountrySearch" type="text" role="combobox" aria-label="Search phone countries and calling codes" aria-autocomplete="list" aria-haspopup="listbox" aria-expanded="false" aria-controls="pbPhoneCountryList" autocomplete="off" placeholder="Search country">
+            <input id="pbPhoneCountry" name="phoneCountry" type="hidden">
+            <ul class="country-picker-list" id="pbPhoneCountryList" role="listbox" aria-label="Phone countries" hidden></ul>
+          </div>
+          <input id="pbPhone" name="phone" type="tel" inputmode="tel" autocomplete="tel-national" placeholder="Mobile number" required>
+        </div></div>
+        <div class="fld"><label for="pbCity">City</label><input id="pbCity" name="city" autocomplete="address-level2" required></div>
+        <div class="fld"><label for="pbAddress">Full address</label><textarea id="pbAddress" name="address" autocomplete="street-address" maxlength="500" required></textarea></div>
+        <div class="fld"><label for="pbCountrySearch">Country</label><div class="country-picker">
+          <span class="country-picker-flag" id="pbCountryFlag" aria-hidden="true"></span>
+          <input id="pbCountrySearch" type="text" role="combobox" aria-label="Search countries" aria-autocomplete="list" aria-haspopup="listbox" aria-expanded="false" aria-controls="pbCountryList" autocomplete="off" placeholder="Search or select a country">
+          <input id="pbCountry" name="country" type="hidden">
+          <ul class="country-picker-list" id="pbCountryList" role="listbox" aria-label="Countries" hidden></ul>
+        </div></div>
         <div class="row2">
           <div class="fld"><label for="pbEdition">Edition</label>
             <select id="pbEdition" name="edition">
@@ -360,10 +386,148 @@ footer::before{content:"";position:absolute;left:0;right:0;top:0;height:1px;back
      The source line carries the details so nothing is lost before the dedicated sheet is live.
      PREBOOK_ENDPOINT: paste the web-app URL of FrostPrebook.gs once deployed; it stores every field in its own column. */
   var MASTER = 'https://script.google.com/macros/s/AKfycbxqXNa5d1oYF9yiHJpsxtv6sdtV0KsdGUSg_2oSe--dHl4YIe7tPCYHZzeBsIojmqXt/exec';
-  var PREBOOK_ENDPOINT = '';
+  var PREBOOK_ENDPOINT = 'https://script.google.com/macros/s/AKfycbz3aQOAkFkExo25I81c-6M7Fq-27OJGKoUPc_Phtx6fGbZPGtXQK4hdMvvyGgbSTjct/exec';
   var PRICE = 12000, MAXQ = 10;
   var f = document.getElementById('pbForm'), card = document.getElementById('pbCard');
   var q = document.getElementById('pbQty'), total = document.getElementById('pbTotal'), msg = document.getElementById('pbMsg'), btn = document.getElementById('pbBtn');
+  var countries = [
+    ['AE','United Arab Emirates','971'],['AR','Argentina','54'],['AT','Austria','43'],['AU','Australia','61'],['BD','Bangladesh','880'],['BE','Belgium','32'],['BH','Bahrain','973'],['BR','Brazil','55'],['CA','Canada','1'],['CH','Switzerland','41'],['CN','China','86'],['DE','Germany','49'],['DK','Denmark','45'],['EG','Egypt','20'],['ES','Spain','34'],['FI','Finland','358'],['FR','France','33'],['GB','United Kingdom','44'],['GR','Greece','30'],['HK','Hong Kong','852'],['ID','Indonesia','62'],['IE','Ireland','353'],['IL','Israel','972'],['IN','India','91'],['IT','Italy','39'],['JP','Japan','81'],['KE','Kenya','254'],['KR','South Korea','82'],['KW','Kuwait','965'],['LK','Sri Lanka','94'],['MX','Mexico','52'],['MY','Malaysia','60'],['NG','Nigeria','234'],['NL','Netherlands','31'],['NO','Norway','47'],['NP','Nepal','977'],['NZ','New Zealand','64'],['OM','Oman','968'],['PH','Philippines','63'],['PK','Pakistan','92'],['PL','Poland','48'],['PT','Portugal','351'],['QA','Qatar','974'],['RU','Russia','7'],['SA','Saudi Arabia','966'],['SE','Sweden','46'],['SG','Singapore','65'],['TH','Thailand','66'],['TR','Türkiye','90'],['TW','Taiwan','886'],['UA','Ukraine','380'],['US','United States','1'],['VN','Vietnam','84'],['ZA','South Africa','27']
+  ];
+  var phoneCountry = document.getElementById('pbPhoneCountry'), shippingCountry = document.getElementById('pbCountry');
+  function flag(code){ return String.fromCodePoint.apply(null, code.split('').map(function(c){ return c.charCodeAt(0) + 127397; })); }
+  function countryFlagElement(code){
+    var wrapper = document.createElement('span'), image = document.createElement('img');
+    wrapper.className = 'country-flag';
+    wrapper.setAttribute('aria-hidden', 'true');
+    image.src = 'https://flagcdn.com/w40/' + code.toLowerCase() + '.png';
+    image.alt = '';
+    image.width = 22;
+    image.height = 16;
+    image.loading = 'lazy';
+    image.addEventListener('error', function(){
+      wrapper.textContent = code;
+      wrapper.classList.add('country-flag-fallback');
+    }, {once: true});
+    wrapper.appendChild(image);
+    return wrapper;
+  }
+  countries.sort(function(a, b){ return a[1].localeCompare(b[1]); });
+  function setupCountryPicker(config){
+    var valueInput = document.getElementById(config.valueId), searchInput = document.getElementById(config.searchId);
+    var flagContainer = document.getElementById(config.flagId), list = document.getElementById(config.listId), activeIndex = -1;
+    function selectedCountry(){
+      return countries.filter(function(country){ return country[0] === valueInput.value; })[0];
+    }
+    function displayValue(country){
+      return config.showCallingCode ? '+' + country[2] : country[1];
+    }
+    function closePicker(restoreValue){
+      list.hidden = true;
+      searchInput.setAttribute('aria-expanded', 'false');
+      searchInput.removeAttribute('aria-activedescendant');
+      activeIndex = -1;
+      if (restoreValue) searchInput.value = displayValue(selectedCountry());
+    }
+    function chooseCountry(country){
+      valueInput.value = country[0];
+      flagContainer.textContent = '';
+      flagContainer.appendChild(countryFlagElement(country[0]));
+      searchInput.value = displayValue(country);
+      closePicker(false);
+    }
+    function options(){
+      return list.querySelectorAll('[role="option"]:not([aria-disabled="true"])');
+    }
+    function setActive(index){
+      var items = options();
+      if (!items.length) return;
+      activeIndex = (index + items.length) % items.length;
+      Array.prototype.forEach.call(items, function(item, itemIndex){
+        item.classList.toggle('active', itemIndex === activeIndex);
+      });
+      searchInput.setAttribute('aria-activedescendant', items[activeIndex].id);
+      if (items[activeIndex].scrollIntoView) items[activeIndex].scrollIntoView({block: 'nearest'});
+    }
+    function render(query){
+      var normalized = query.trim().toLowerCase(), dialQuery = normalized.replace(/^\+/, '');
+      var matches = countries.filter(function(country){
+        return !normalized || country[1].toLowerCase().indexOf(normalized) !== -1 ||
+          country[0].toLowerCase() === normalized || (dialQuery && country[2].indexOf(dialQuery) === 0);
+      });
+      list.textContent = '';
+      matches.forEach(function(country){
+        var option = document.createElement('li'), label = document.createElement('span');
+        option.id = config.optionIdPrefix + country[0];
+        option.setAttribute('role', 'option');
+        option.setAttribute('aria-selected', String(country[0] === valueInput.value));
+        option.appendChild(countryFlagElement(country[0]));
+        label.textContent = config.showCallingCode ? country[1] + ' (+' + country[2] + ')' : country[1];
+        option.appendChild(label);
+        option.addEventListener('mousedown', function(event){ event.preventDefault(); });
+        option.addEventListener('click', function(){ chooseCountry(country); });
+        list.appendChild(option);
+      });
+      if (!matches.length) {
+        var empty = document.createElement('li');
+        empty.setAttribute('role', 'option');
+        empty.setAttribute('aria-disabled', 'true');
+        empty.textContent = 'No countries found';
+        list.appendChild(empty);
+      }
+      activeIndex = -1;
+      list.hidden = false;
+      searchInput.setAttribute('aria-expanded', 'true');
+      searchInput.removeAttribute('aria-activedescendant');
+    }
+    searchInput.addEventListener('focus', function(){
+      render('');
+      var selected = selectedCountry(), items = options(), selectedIndex = -1;
+      Array.prototype.forEach.call(items, function(item, index){
+        if (item.id === config.optionIdPrefix + selected[0]) selectedIndex = index;
+      });
+      if (selectedIndex >= 0) setActive(selectedIndex);
+      searchInput.select();
+    });
+    searchInput.addEventListener('input', function(){ render(searchInput.value); });
+    searchInput.addEventListener('keydown', function(event){
+      var items = options();
+      if (event.key === 'ArrowDown') {
+        event.preventDefault();
+        if (list.hidden) render('');
+        setActive(activeIndex + 1);
+      } else if (event.key === 'ArrowUp') {
+        event.preventDefault();
+        if (list.hidden) render('');
+        setActive(activeIndex < 0 ? options().length - 1 : activeIndex - 1);
+      } else if (event.key === 'Enter' && !list.hidden) {
+        event.preventDefault();
+        items = options();
+        if (items.length) {
+          var optionIndex = activeIndex < 0 ? 0 : activeIndex;
+          var code = items[optionIndex].id.replace(config.optionIdPrefix, '');
+          chooseCountry(countries.filter(function(country){ return country[0] === code; })[0]);
+        }
+      } else if (event.key === 'Escape' && !list.hidden) {
+        event.preventDefault();
+        closePicker(true);
+      }
+    });
+    searchInput.addEventListener('blur', function(){
+      window.setTimeout(function(){
+        if (document.activeElement !== searchInput) closePicker(true);
+      }, 150);
+    });
+    chooseCountry(countries.filter(function(country){ return country[0] === config.defaultCountry; })[0]);
+    return {getSelected: selectedCountry};
+  }
+  var phoneCountryPicker = setupCountryPicker({
+    valueId: 'pbPhoneCountry', searchId: 'pbPhoneCountrySearch', flagId: 'pbPhoneCountryFlag',
+    listId: 'pbPhoneCountryList', optionIdPrefix: 'pbPhoneOption-', defaultCountry: 'IN', showCallingCode: true
+  });
+  var shippingCountryPicker = setupCountryPicker({
+    valueId: 'pbCountry', searchId: 'pbCountrySearch', flagId: 'pbCountryFlag',
+    listId: 'pbCountryList', optionIdPrefix: 'pbShippingOption-', defaultCountry: 'IN', showCallingCode: false
+  });
   var fmt = function(n){ return '₹' + n.toLocaleString('en-IN'); };
   function clampQ(){ var v = parseInt(q.value, 10); if (isNaN(v) || v < 1) v = 1; if (v > MAXQ) v = MAXQ; q.value = v; total.textContent = fmt(v * PRICE); return v; }
   document.getElementById('qtyMinus').addEventListener('click', function(){ q.value = (parseInt(q.value, 10) || 1) - 1; clampQ(); });
@@ -377,17 +541,34 @@ footer::before{content:"";position:absolute;left:0;right:0;top:0;height:1px;back
   f.addEventListener('input', function(e){ if (e.target.getAttribute('aria-invalid')) { e.target.removeAttribute('aria-invalid'); setMsg('', ''); } });
   f.addEventListener('submit', function(ev){
     ev.preventDefault();
-    var name = document.getElementById('pbName'), email = document.getElementById('pbEmail'), phone = document.getElementById('pbPhone'), city = document.getElementById('pbCity'), agree = document.getElementById('pbAgree');
+    var name = document.getElementById('pbName'), email = document.getElementById('pbEmail'), phone = document.getElementById('pbPhone'), city = document.getElementById('pbCity'), address = document.getElementById('pbAddress'), agree = document.getElementById('pbAgree');
     if (name.value.trim().length < 2) return bad(name, 'Please enter your full name.');
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email.value.trim())) return bad(email, 'Please enter a valid email address.');
-    var digits = phone.value.replace(/\D/g, '');
-    if (digits.length < 10 || digits.length > 13) return bad(phone, 'Please enter a valid mobile number.');
+    var selectedCountry = phoneCountryPicker.getSelected(), selectedShippingCountry = shippingCountryPicker.getSelected(), callingCode = selectedCountry[2];
+    var phoneInput = phone.value.trim(), digits = phoneInput.replace(/\D/g, '');
+    if (phoneInput.charAt(0) === '+' && digits.indexOf(callingCode) === 0) digits = digits.slice(callingCode.length);
+    if (phoneInput.charAt(0) === '+' && phoneInput.replace(/\D/g, '').indexOf(callingCode) !== 0) return bad(phone, 'The phone number country code does not match your selection.');
+    if (digits.length < 6 || digits.length + callingCode.length > 15) return bad(phone, 'Please enter a valid mobile number.');
     if (city.value.trim().length < 2) return bad(city, 'Please enter your city.');
+    if (address.value.trim().length < 8) return bad(address, 'Please enter your full delivery address.');
+    if (!shippingCountry.value) return bad(document.getElementById('pbCountrySearch'), 'Please select your country.');
     if (!agree.checked) { agree.focus(); setMsg('Please agree to the Terms and Privacy policy.', 'err'); return; }
     if (typeof fetch !== 'function') { setMsg('Please email info@frostactive.com to pre-book.', 'err'); return; }
     var qty = clampQ();
-    var data = {name: name.value.trim(), email: email.value.trim(), phone: phone.value.trim(), city: city.value.trim(), edition: sel.value, quantity: String(qty), updates: document.getElementById('pbNews').checked ? 'yes' : 'no', page: 'prebook'};
-    var source = 'Pre-book | ' + [data.name, data.phone, data.city, data.edition, 'qty ' + qty, 'updates ' + data.updates].join(' | ');
+    var data = {name: name.value.trim(), email: email.value.trim(), phone: '+' + callingCode + ' ' + digits, phoneCountry: flag(selectedCountry[0]) + ' ' + selectedCountry[1] + ' (+' + callingCode + ')', address: address.value.trim(), city: city.value.trim(), country: flag(selectedShippingCountry[0]) + ' ' + selectedShippingCountry[1], edition: sel.value, quantity: String(qty), termsAccepted: 'yes', updates: document.getElementById('pbNews').checked ? 'yes' : 'no', page: 'prebook'};
+    var source = 'Pre-book | ' + [
+      'Name: ' + data.name,
+      'Email: ' + data.email,
+      'Phone: ' + data.phone,
+      'Phone country: ' + data.phoneCountry,
+      'Full address: ' + data.address,
+      'City: ' + data.city,
+      'Country: ' + data.country,
+      'Edition: ' + data.edition,
+      'Quantity: ' + data.quantity,
+      'Terms and privacy accepted: ' + data.termsAccepted,
+      'Production updates: ' + data.updates
+    ].join(' | ');
     var enc = function(o){ return Object.keys(o).map(function(k){ return encodeURIComponent(k) + '=' + encodeURIComponent(o[k]); }).join('&'); };
     var posts = [fetch(MASTER, {method: 'POST', mode: 'no-cors', headers: {'Content-Type': 'application/x-www-form-urlencoded'}, body: enc({email: data.email, source: source})})];
     if (PREBOOK_ENDPOINT) posts.push(fetch(PREBOOK_ENDPOINT, {method: 'POST', mode: 'no-cors', headers: {'Content-Type': 'application/x-www-form-urlencoded'}, body: enc(data)}));

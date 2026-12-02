@@ -387,9 +387,10 @@ footer::before{content:"";position:absolute;left:0;right:0;top:0;height:1px;back
   var y = document.getElementById('year'); if (y) y.textContent = String(new Date().getFullYear());
 })();
 
-/* Shared lead form: validates, then posts email + a one-line summary to the master Google Sheet (same endpoint as the live site). */
+/* Team enquiry form: validates, then posts to the master sheet and, once configured, a dedicated team-leads sheet. */
 function frostForm(opts){
   var MASTER = 'https://script.google.com/macros/s/AKfycbxqXNa5d1oYF9yiHJpsxtv6sdtV0KsdGUSg_2oSe--dHl4YIe7tPCYHZzeBsIojmqXt/exec';
+  var TEAM_SHEET_ENDPOINT = 'https://script.google.com/macros/s/AKfycbwooVhHusHYuJQM0Yd1iV7OIpaF_tQANsTjexxTgy27fNp0pL2ugGIb91Jv2OMi06mF/exec';
   var f = document.getElementById(opts.form), card = f.closest('.fcard'), msg = card.querySelector('.fmsg'), btn = f.querySelector('button[type=submit]');
   function setMsg(t, c){ msg.textContent = t; msg.className = 'fmsg' + (c ? ' ' + c : ''); }
   f.addEventListener('input', function(e){ if (e.target.getAttribute('aria-invalid')) { e.target.removeAttribute('aria-invalid'); setMsg('', ''); } });
@@ -406,9 +407,16 @@ function frostForm(opts){
     if (agree && !agree.checked) { agree.focus(); setMsg('Please agree to the Privacy policy.', 'err'); return; }
     if (typeof fetch !== 'function') { setMsg('Please email info@frostactive.com.', 'err'); return; }
     var source = opts.source + ' | ' + opts.fields.filter(function(d){ return d.key !== 'email'; }).map(function(d){ return vals[d.key] || '-'; }).join(' | ');
+    var data = {};
+    Object.keys(vals).forEach(function(key){ data[key] = vals[key]; });
+    data.privacyAccepted = agree && agree.checked ? 'yes' : 'no';
+    data.page = opts.form;
+    var encode = function(values){ return Object.keys(values).map(function(key){ return encodeURIComponent(key) + '=' + encodeURIComponent(values[key]); }).join('&'); };
     btn.disabled = true; setMsg('Sending…', '');
-    fetch(MASTER, {method: 'POST', mode: 'no-cors', headers: {'Content-Type': 'application/x-www-form-urlencoded'},
-      body: 'email=' + encodeURIComponent(vals.email) + '&source=' + encodeURIComponent(source.slice(0, 1800))})
+    var posts = [fetch(MASTER, {method: 'POST', mode: 'no-cors', headers: {'Content-Type': 'application/x-www-form-urlencoded'},
+      body: encode({email: vals.email, source: source.slice(0, 1800)})})];
+    if (TEAM_SHEET_ENDPOINT) posts.push(fetch(TEAM_SHEET_ENDPOINT, {method: 'POST', mode: 'no-cors', headers: {'Content-Type': 'application/x-www-form-urlencoded'}, body: encode(data)}));
+    Promise.all(posts)
       .then(function(){ card.classList.add('sent'); var d = card.querySelector('.fdone'); d.setAttribute('tabindex', '-1'); d.focus(); if (window.gtag) window.gtag('event', 'generate_lead', {form: opts.form}); })
       .catch(function(){ btn.disabled = false; setMsg('Something went wrong. Please try again, or email info@frostactive.com.', 'err'); });
   });

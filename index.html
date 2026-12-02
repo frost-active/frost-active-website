@@ -2527,12 +2527,8 @@ html[data-slide="faq"] .counter{opacity:0}
   if (slides[current].id === 'editions') onEnterHooks.editions();
 
   /* ---------- signup form ---------- */
-  /* Same Google Apps Script lists as the live frostactive.com newsletter (no secrets: these are public web-app URLs). */
-  var FORM_ENDPOINTS = [
-    'https://script.google.com/macros/s/AKfycbzKvZ0eEtE8pt79rgvozrqs6kfkJoTkbcCFXDn9uuDrpg5qsdAsLn-uTVM25fycBsXI/exec',
-    'https://script.google.com/macros/s/AKfycbxqXNa5d1oYF9yiHJpsxtv6sdtV0KsdGUSg_2oSe--dHl4YIe7tPCYHZzeBsIojmqXt/exec'
-  ];
-  var FORM_SOURCE = 'FROST Aura page - Stay close';
+  /* Public Apps Script web app that stores newsletter email addresses in the EMAILS sheet. */
+  var EMAIL_SHEET_ENDPOINT = 'https://script.google.com/macros/s/AKfycbzKvZ0eEtE8pt79rgvozrqs6kfkJoTkbcCFXDn9uuDrpg5qsdAsLn-uTVM25fycBsXI/exec';
   var form = document.getElementById('signupForm');
   var email = document.getElementById('emailInput');
   var note = document.getElementById('formNote');
@@ -2551,11 +2547,9 @@ html[data-slide="faq"] .counter{opacity:0}
     if (typeof fetch !== 'function') { setNote('Please email info@frostactive.com and we\'ll add you.', 'err'); return; }
     sBtn.disabled = true;
     setNote('Adding you\u2026', '');
-    var body = 'email=' + encodeURIComponent(v) + '&source=' + encodeURIComponent(FORM_SOURCE);
+    var body = 'email=' + encodeURIComponent(v);
     /* Apps Script web apps answer cross-origin posts opaquely, so success means the request was sent. */
-    Promise.all(FORM_ENDPOINTS.map(function(u){
-      return fetch(u, {method: 'POST', mode: 'no-cors', headers: {'Content-Type': 'application/x-www-form-urlencoded'}, body: body});
-    })).then(function(){
+    fetch(EMAIL_SHEET_ENDPOINT, {method: 'POST', mode: 'no-cors', headers: {'Content-Type': 'application/x-www-form-urlencoded'}, body: body}).then(function(){
       setNote('You\'re on the list. We\'ll write when it matters.', 'ok'); email.value = ''; sBtn.disabled = false;
       if (window.gtag) window.gtag('event', 'sign_up', {method: 'stay_close'});
     }).catch(function(){
