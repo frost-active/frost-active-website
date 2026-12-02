@@ -72,7 +72,7 @@ const Header = () => {
                            
                                <motion.div whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }}>
                              <Button className="bg-primary/90 hover:bg-primary/90 text-white font-['Roboto'] px-5 sm:px-2 py-3 rounded-lg text-sm sm:text-base shadow-md">
-                               <a href="/order">Pre-order for $1</a>
+                               <a href="/prebook">Pre-book Aura</a>
                              </Button>
                            </motion.div>
                          </div>
@@ -196,7 +196,7 @@ const AboutPage = () => {
       That’s why we created FROST Aura
     </h3>
     <p className="text-26 font-regular text-[#021637] leading-tight mt-2" style={{ fontFamily: 'Roboto' }}>
-      A screen-free desktop companion that gently reminds <br />
+      A desk wellness companion that gently reminds <br />
       you to <span className="tracking-widest">hydrate, breathe, stretch, and reset.</span>
       <br />
       No apps. No distractions. Just presence.

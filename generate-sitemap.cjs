@@ -6,16 +6,29 @@ const today = new Date().toISOString().split('T')[0]; // Format: YYYY-MM-DD
 
 const routes = [
   '/',
-  '/order',
+  '/how',
+  '/prebook',
   '/about',
   '/blogs',
-  '/blogs2',
-  '/blogs3',
-  '/blogs4',
-  '/about',
+  '/blog1',
+  '/blog2',
+  '/blog3',
+  '/blog4',
   '/djangel',
   '/community',
-  '/invest'
+  '/invest',
+  '/shipping',
+  '/refund',
+  '/terms',
+  '/privacy',
+  '/teams',
+  '/editions/students',
+  '/editions/seekers',
+  '/editions/patients',
+  '/science',
+  '/gallery',
+  '/contact',
+  '/waterintakecalculator'
 ];
 
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>

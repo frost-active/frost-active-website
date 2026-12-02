@@ -1,0 +1,81 @@
+# Builds the Hostinger public_html folder on every push and publishes it:
+#   - to the `hostinger` branch (contents = public_html, ready for Hostinger's Git deployment)
+#   - as a downloadable zip on the Actions run (Artifacts: frostactive-public_html)
+name: Hostinger build
+
+on:
+  push:
+    branches: [main, launch/aura-static-pages]
+    paths-ignore: ['**.md']
+  workflow_dispatch:
+    inputs:
+      force:
+        description: Overwrite hand-made commits on the hostinger branch (only after copying them into the source)
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: hostinger-build
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - name: Install
+        run: npm ci
+
+      - name: Build for Hostinger
+        run: npm run build:hostinger
+
+      - name: Upload zip
+        uses: actions/upload-artifact@v4
+        with:
+          name: frostactive-public_html
+          path: build/frostactive-public_html.zip
+          retention-days: 30
+
+      - name: Publish to the hostinger branch
+        env:
+          TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        # Each build is a normal commit on top of the last one (no force-push),
+        # so Hostinger's "git pull" deployment always fast-forwards.
+        run: |
+          REMOTE="https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          mkdir ../hostinger && cd ../hostinger
+          if git ls-remote --exit-code --heads "$REMOTE" hostinger >/dev/null; then
+            git clone -q --depth 1 --branch hostinger "$REMOTE" .
+            # Guard: if someone committed to hostinger by hand, stop instead of overwriting their work.
+            LAST_AUTHOR="$(git log -1 --format=%an)"
+            if [ "$LAST_AUTHOR" != "github-actions[bot]" ]; then
+              {
+                echo "### Stopped: the hostinger branch has a hand-made commit"
+                echo "Last commit on hostinger is by **$LAST_AUTHOR**: $(git log -1 --format='%h %s')"
+                echo "Copy those changes into public/ (see HOSTING.md), push, then re-run this workflow with 'Run workflow' and tick 'force'."
+              } >> "$GITHUB_STEP_SUMMARY"
+              if [ "${{ github.event.inputs.force }}" != "true" ]; then exit 1; fi
+            fi
+          else
+            git init -q -b hostinger && git remote add origin "$REMOTE"
+          fi
+          find . -mindepth 1 -maxdepth 1 ! -name .git -exec rm -rf {} +
+          cp -a "$GITHUB_WORKSPACE/build/public_html/." .
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "No changes to publish" >> "$GITHUB_STEP_SUMMARY"; exit 0
+          fi
+          git commit -q -m "Hostinger build from ${GITHUB_REF_NAME} @ ${GITHUB_SHA::7}"
+          git push -q origin HEAD:hostinger
+          echo "Published ${GITHUB_SHA::7} to the hostinger branch" >> "$GITHUB_STEP_SUMMARY"
