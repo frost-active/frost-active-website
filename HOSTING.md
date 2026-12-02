@@ -8,6 +8,10 @@ frostactive.com is served from Hostinger's `public_html`, which deploys the **`h
 `launch/aura-static-pages` rebuilds it from the source and replaces its files, so
 edits made there are lost on the next build.
 
+If someone does commit to `hostinger` by hand, the next build stops with a warning instead of
+overwriting it. Copy the change into the source, push, then re-run "Hostinger build" from the
+Actions tab with **force** ticked.
+
 Make changes here instead, on `launch/aura-static-pages` (or `main`):
 
 | To change | Edit |

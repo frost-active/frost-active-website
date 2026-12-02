@@ -8,6 +8,11 @@ on:
     branches: [main, launch/aura-static-pages]
     paths-ignore: ['**.md']
   workflow_dispatch:
+    inputs:
+      force:
+        description: Overwrite hand-made commits on the hostinger branch (only after copying them into the source)
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -50,6 +55,16 @@ jobs:
           mkdir ../hostinger && cd ../hostinger
           if git ls-remote --exit-code --heads "$REMOTE" hostinger >/dev/null; then
             git clone -q --depth 1 --branch hostinger "$REMOTE" .
+            # Guard: if someone committed to hostinger by hand, stop instead of overwriting their work.
+            LAST_AUTHOR="$(git log -1 --format=%an)"
+            if [ "$LAST_AUTHOR" != "github-actions[bot]" ]; then
+              {
+                echo "### Stopped: the hostinger branch has a hand-made commit"
+                echo "Last commit on hostinger is by **$LAST_AUTHOR**: $(git log -1 --format='%h %s')"
+                echo "Copy those changes into public/ (see HOSTING.md), push, then re-run this workflow with 'Run workflow' and tick 'force'."
+              } >> "$GITHUB_STEP_SUMMARY"
+              if [ "${{ github.event.inputs.force }}" != "true" ]; then exit 1; fi
+            fi
           else
             git init -q -b hostinger && git remote add origin "$REMOTE"
           fi
