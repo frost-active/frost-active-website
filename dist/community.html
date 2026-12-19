@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<!--
+  SITE_MAP (frostactive.com, clean URLs)
+  /  ·  /how (FROST Aura)  ·  /science  ·  /gallery  ·  /prebook  ·  /teams
+  /editions/students  ·  /editions/seekers  ·  /editions/patients  ·  /waterintakecalculator
+  /community  ·  /about  ·  /contact  ·  /privacy  ·  /terms  ·  /refund  ·  /shipping
+  App: https://habit.frostactive.com/ (separate host)
+-->
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FROST Community Beta · Be part of what comes next</title>
+<meta name="description" content="Join the FROST Community Beta: early dock access, direct product feedback, beta recognition and a chance to co-create FROST Aura with the team.">
+<link rel="canonical" href="https://frostactive.com/community">
+<meta name="theme-color" content="#060F16">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="FROST Active">
+<meta property="og:title" content="FROST Community Beta · Be part of what comes next">
+<meta property="og:description" content="Join the FROST Community Beta: early dock access, direct product feedback, beta recognition and a chance to co-create FROST Aura with the team.">
+<meta property="og:url" content="https://frostactive.com/community">
+<meta property="og:image" content="https://frostactive.com/images/og-aura-1200x630.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="FROST Community Beta · Be part of what comes next">
+<meta name="twitter:description" content="Join the FROST Community Beta: early dock access, direct product feedback, beta recognition and a chance to co-create FROST Aura with the team.">
+<meta name="twitter:image" content="https://frostactive.com/images/og-aura-1200x630.jpg">
+<link rel="icon" type="image/svg+xml" href='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><circle cx="32" cy="32" r="26" fill="none" stroke="%233A9ED7" stroke-width="8"/><path d="M14 38 Q22 30 28 36 Q32 26 36 36 Q42 30 50 38" fill="none" stroke="%233A9ED7" stroke-width="6" stroke-linecap="round"/></svg>'>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@500;600;700;800&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
+<!-- Analytics: Google Analytics 4 (G-99JHLLHHSR, same property as frostactive.com), loaded only after cookie consent. See the consent script at the end of <body>. -->
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://frostactive.com/#org","name":"FROST Active","legalName":"Crowdiego Labs Pvt Ltd","url":"https://frostactive.com/","logo":"https://frostactive.com/images/frost-wordmark.png","email":"info@frostactive.com","telephone":"+91-9535910144","address":{"@type":"PostalAddress","streetAddress":"Office No. 204, Surya Prema Building, Doddakallasandra","addressLocality":"Bengaluru","addressRegion":"Karnataka","postalCode":"560062","addressCountry":"IN"}}]}</script>
+<style>
+:root{
+  --blue:#3A9ED7;--blue-deep:#2A80B5;--ice:#BFE6F8;--frost:#EAF5FC;
+  --night:#060F16;--night-2:#0B1A24;--night-3:#112532;
+  --line-d:rgba(191,230,248,.14);--txt-d:rgba(234,245,252,.78);--txt-d2:rgba(234,245,252,.6);
+  --paper:#FFFFFF;--porcelain:#F4F7F9;--ink:#0B1820;--char:#33424C;--mut:#5A6973;--line:#E1E8ED;
+  --grad:linear-gradient(110deg,#E4F4FC 0%,#9AD7F3 42%,#3A9ED7 100%);
+  --grad-ink:linear-gradient(110deg,#2A80B5 0%,#3A9ED7 55%,#6BBBE6 100%);
+  --mint:#5DCAA5;--sky:#29ABE2;--navy:#041828;
+  --d:'Syne',sans-serif;--b:'DM Sans',sans-serif;--ease:cubic-bezier(.2,.7,.1,1);--nav:72px;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--b);font-weight:400;background:var(--paper);color:var(--char);line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--blue);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1160px;margin:0 auto;padding:0 28px}
+.skip{position:absolute;left:-9999px;top:0;z-index:999;background:var(--ink);color:#fff;padding:10px 16px}
+.skip:focus{left:12px;top:12px}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.ph{background:#FFF4D6;color:#6B4700;border-radius:6px;padding:0 6px;font-weight:700;font-size:.86em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.grad{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.grad-ink{background:var(--grad-ink);-webkit-background-clip:text;background-clip:text;color:transparent}
+.eyebrow{display:inline-flex;align-items:center;gap:14px;font-size:11px;font-weight:500;letter-spacing:.32em;text-transform:uppercase;color:var(--blue-deep)}
+.eyebrow::before{content:"";width:28px;height:1px;background:currentColor;opacity:.6}
+.dark .eyebrow{color:var(--ice)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:15px 30px;border-radius:999px;font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;border:1px solid transparent;cursor:pointer;transition:background .3s,color .3s,border-color .3s,transform .3s var(--ease)}
+.btn:hover{transform:translateY(-1px)}
+.btn-ice{background:#fff;color:var(--ink)}.btn-ice:hover{background:var(--ice)}
+.btn-ink{background:var(--ink);color:#fff}.btn-ink:hover{background:var(--blue-deep)}
+.btn-ghost{border-color:var(--line-d);color:#fff;background:transparent}.btn-ghost:hover{border-color:var(--ice)}
+.btn[disabled]{opacity:.6;cursor:wait;transform:none}
+.arrow{display:inline-flex;align-items:center;gap:12px;font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase}
+.arrow::after{content:"";width:22px;height:1px;background:currentColor;transition:width .3s var(--ease)}
+.arrow:hover::after{width:34px}
+/* nav */
+.gnav{position:sticky;top:0;z-index:200;background:rgba(6,15,22,.86);backdrop-filter:blur(20px) saturate(140%);-webkit-backdrop-filter:blur(20px) saturate(140%);border-bottom:1px solid var(--line-d)}
+.gnav-inner{height:var(--nav);display:flex;align-items:center;justify-content:space-between;gap:24px}
+.logo img{height:22px;width:auto}
+.gnav-links{display:flex;gap:30px}
+.gnav-links a{font-size:11.5px;font-weight:500;letter-spacing:.2em;text-transform:uppercase;color:var(--txt-d2);transition:color .25s}
+.gnav-links a:hover,.gnav-links a[aria-current="page"]{color:#fff}
+.gnav-right{display:flex;align-items:center;gap:10px}
+.gnav-cta{padding:10px 20px;border-radius:999px;border:1px solid var(--line-d);color:#fff;font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;transition:background .25s,border-color .25s}
+.gnav-cta:hover,.gnav-cta[aria-current="page"]{border-color:var(--ice);background:rgba(191,230,248,.08)}
+.menu-btn{display:none;width:44px;height:44px;border-radius:50%;border:1px solid var(--line-d);background:transparent;cursor:pointer;align-items:center;justify-content:center}
+.menu-btn span,.menu-btn span::before,.menu-btn span::after{display:block;width:16px;height:1.5px;background:#fff;position:relative;transition:transform .3s}
+.menu-btn span::before,.menu-btn span::after{content:"";position:absolute;left:0}
+.menu-btn span::before{top:-5px}.menu-btn span::after{top:5px}
+.menu-btn[aria-expanded="true"] span{background:transparent}
+.menu-btn[aria-expanded="true"] span::before{transform:translateY(5px) rotate(45deg)}
+.menu-btn[aria-expanded="true"] span::after{transform:translateY(-5px) rotate(-45deg)}
+.mnav{display:none;border-top:1px solid var(--line-d);background:rgba(6,15,22,.97)}
+.mnav.open{display:block}
+.mnav ul{list-style:none;padding:8px 28px 18px}
+.mnav a{display:block;padding:14px 0;border-bottom:1px solid var(--line-d);font-weight:500;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#EAF5FC}
+@media(max-width:900px){.gnav-links{display:none}.menu-btn{display:inline-flex}}
+/* hero bands */
+.dark{background:var(--night);color:var(--txt-d)}
+.band{position:relative;overflow:hidden;padding:clamp(56px,10vh,110px) 0 clamp(48px,8vh,90px)}
+.band.dark{background:radial-gradient(90% 70% at 85% 0%,rgba(58,158,215,.22),transparent 60%),radial-gradient(70% 60% at 0% 100%,rgba(42,128,181,.14),transparent 60%),var(--night)}
+.band h1{font-family:var(--d);font-weight:600;font-size:clamp(38px,6vw,76px);line-height:1.02;letter-spacing:-.035em;color:#fff;margin-top:18px}
+.band .lede{margin-top:18px;max-width:560px;font-size:clamp(16px,1.6vw,18px);font-weight:300;color:var(--txt-d)}
+/* legal / reading pages */
+.doc{padding:clamp(40px,7vh,80px) 0 clamp(60px,10vh,110px);background:var(--porcelain)}
+.doc-grid{display:grid;grid-template-columns:240px minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:start}
+.toc{position:sticky;top:calc(var(--nav) + 24px);font-size:13px}
+.toc b{display:block;font-size:10.5px;font-weight:500;letter-spacing:.24em;text-transform:uppercase;color:var(--mut);margin-bottom:10px}
+.toc ol{list-style:none;border-left:1px solid var(--line)}
+.toc a{display:block;padding:6px 0 6px 16px;margin-left:-1px;border-left:1px solid transparent;color:var(--mut);transition:color .2s,border-color .2s}
+.toc a:hover,.toc a.on{color:var(--ink);border-left-color:var(--blue)}
+.prose{max-width:760px;background:#fff;border:1px solid var(--line);border-radius:24px;padding:clamp(26px,4vw,52px)}
+.prose section+section{margin-top:clamp(28px,4vh,40px);padding-top:clamp(28px,4vh,40px);border-top:1px solid var(--line)}
+.prose h2{font-family:var(--d);font-weight:600;font-size:clamp(20px,2.2vw,24px);letter-spacing:-.015em;color:var(--ink);margin-bottom:12px;scroll-margin-top:calc(var(--nav) + 20px)}
+.prose p,.prose li{font-size:15.5px;font-weight:300;color:var(--char)}
+.prose p+p{margin-top:10px}
+.prose ul{margin-top:10px;padding-left:20px}
+.prose li+li{margin-top:6px}
+.prose a{color:var(--blue-deep);text-decoration:underline;text-underline-offset:3px}
+.prose strong{font-weight:600;color:var(--ink)}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin-top:clamp(26px,4vh,40px);max-width:880px}
+.fact{padding:16px 18px;border-radius:18px;border:1px solid var(--line-d);background:rgba(191,230,248,.05)}
+.fact dt{font-size:10px;font-weight:500;letter-spacing:.22em;text-transform:uppercase;color:var(--txt-d2)}
+.fact dd{margin-top:6px;font-family:var(--d);font-weight:600;font-size:16px;color:#fff;line-height:1.25}
+.updated{margin-top:14px;font-size:12.5px;color:var(--txt-d2)}
+@media(max-width:900px){.doc-grid{grid-template-columns:1fr}.toc{position:static;background:#fff;border:1px solid var(--line);border-radius:18px;padding:14px 18px}.toc ol{display:flex;flex-wrap:wrap;gap:4px 14px;border:0}.toc a{padding:4px 0;border:0}}
+/* footer: matches the FROST Aura page */
+footer{position:relative;background:radial-gradient(60% 120% at 12% 0%,rgba(58,158,215,.14),transparent 60%),var(--night);padding:clamp(40px,7vh,72px) 0 22px;font-size:14px;color:var(--txt-d2)}
+footer::before{content:"";position:absolute;left:0;right:0;top:0;height:1px;background:linear-gradient(90deg,transparent,rgba(191,230,248,.5) 30%,rgba(58,158,215,.8) 50%,rgba(191,230,248,.5) 70%,transparent)}
+.foot-grid{display:grid;grid-template-columns:minmax(240px,1.1fr) minmax(0,2.6fr);gap:clamp(24px,4vw,64px);align-items:start}
+.foot-brand{display:flex;flex-direction:column;align-items:flex-start;max-width:320px}
+.foot-brand img{height:22px;width:auto}
+.foot-brand p{margin-top:12px;font-size:12.5px;line-height:1.6;color:var(--txt-d2)}
+.foot-brand .mail{margin-top:8px;font-size:13.5px;color:var(--ice);border-bottom:1px solid rgba(191,230,248,.3);padding-bottom:1px;transition:border-color .2s}
+.foot-brand .mail:hover{border-color:var(--ice)}
+.social{display:flex;gap:8px;margin-top:14px}
+.social a{width:34px;height:34px;border-radius:50%;border:1px solid var(--line-d);display:grid;place-items:center;transition:border-color .25s,background .25s}
+.social a:hover{background:rgba(58,158,215,.18);border-color:rgba(58,158,215,.6)}
+.social svg{width:15px;height:15px;fill:#EAF5FC}
+.foot-links{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px clamp(16px,2.4vw,36px)}
+.foot-links h4{margin-bottom:12px;font-size:10px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:var(--ice)}
+.foot-links ul{list-style:none;display:flex;flex-direction:column;gap:7px;font-size:13px}
+.foot-links a{color:var(--txt-d);transition:color .2s,padding .25s var(--ease)}
+.foot-links a:hover{color:#fff;padding-left:4px}
+.foot-base{margin-top:clamp(24px,4vh,40px);padding-top:16px;border-top:1px solid var(--line-d);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;font-size:11.5px;color:var(--txt-d2)}
+.foot-base .tagline{font-family:var(--d);font-weight:600;letter-spacing:.3em;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+@media(max-width:900px){
+  footer{padding:24px 0 16px}
+  .foot-grid{grid-template-columns:1fr;gap:16px}
+  .foot-brand{display:grid;grid-template-columns:auto 1fr;align-items:center;max-width:none;width:100%;gap:6px 12px}
+  .foot-brand img{height:20px}
+  .foot-brand p{grid-column:1/-1;grid-row:3;margin-top:2px;font-size:12px}
+  .foot-brand .mail{grid-row:2;grid-column:1;margin:0;font-size:12.5px;justify-self:start}
+  .social{grid-row:1/span 2;grid-column:2;justify-self:end;margin:0;gap:6px}
+  .social a{width:32px;height:32px}
+  .foot-links{grid-template-columns:1fr;gap:8px}
+  .foot-links>div{display:flex;align-items:baseline;gap:10px;padding-top:8px;border-top:1px solid var(--line-d)}
+  .foot-links h4{flex:0 0 70px;margin:0;font-size:9px;letter-spacing:.18em}
+  .foot-links ul{flex-direction:row;flex-wrap:wrap;gap:4px 14px;font-size:12.5px}
+  .foot-links a:hover{padding-left:0}
+  .foot-base{margin-top:14px;padding-top:10px;font-size:10.5px}
+}
+/* reveal */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+/* consent */
+.consent{position:fixed;left:50%;bottom:18px;z-index:400;width:min(560px,calc(100% - 24px));display:flex;align-items:center;gap:14px 18px;padding:12px 12px 12px 22px;border-radius:999px;background:rgba(6,15,22,.92);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid var(--line-d);box-shadow:0 18px 50px rgba(0,0,0,.35);color:var(--txt-d);font-size:13px;line-height:1.45;opacity:0;transform:translate(-50%,16px);transition:opacity .35s ease,transform .35s var(--ease)}
+.consent.in{opacity:1;transform:translate(-50%,0)}
+.consent p{flex:1;margin:0}
+.consent a{color:var(--ice);text-decoration:underline;text-underline-offset:3px}
+.consent-btns{display:flex;gap:6px;flex:none}
+.consent button{border-radius:999px;padding:9px 16px;font:600 11.5px/1 var(--b);letter-spacing:.08em;text-transform:uppercase;cursor:pointer}
+.consent-no{background:none;border:1px solid var(--line-d);color:var(--txt-d)}
+.consent-yes{background:var(--ice);border:1px solid var(--ice);color:var(--night)}
+@media(max-width:560px){.consent{flex-direction:column;align-items:stretch;border-radius:20px;padding:14px 16px}.consent-btns button{flex:1}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}html{scroll-behavior:auto}}
+
+.hero2{position:relative;overflow:hidden;background:radial-gradient(80% 70% at 90% 0%,rgba(58,158,215,.24),transparent 60%),radial-gradient(60% 50% at 0% 100%,rgba(41,171,226,.12),transparent 60%),var(--night);color:var(--txt-d);padding:clamp(44px,8vh,96px) 0 clamp(44px,8vh,96px)}
+.hero2-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.hero2 h1{font-family:var(--d);font-weight:600;font-size:clamp(38px,5.4vw,70px);line-height:1.02;letter-spacing:-.035em;color:#fff;margin-top:16px}
+.hero2 .lede{margin-top:18px;max-width:520px;font-size:clamp(16px,1.6vw,18px);font-weight:300;color:var(--txt-d)}
+.hero2 .eyebrow{color:var(--ice)}
+.btns{display:flex;flex-wrap:wrap;gap:14px 22px;align-items:center;margin-top:clamp(22px,4vh,36px)}
+.hero-pic{margin:0;border-radius:28px;overflow:hidden;border:1px solid var(--line-d);box-shadow:0 40px 80px rgba(0,0,0,.4);aspect-ratio:3/2;background:var(--night-3)}
+.hero-pic img{width:100%;height:100%;object-fit:cover}
+.hero-art{margin:0;border-radius:28px;background:#fff;padding:clamp(14px,2vw,26px);box-shadow:0 40px 80px rgba(0,0,0,.35)}
+.hero-art svg{display:block;width:100%;height:auto}
+.ed-eyes{transform-box:fill-box;transform-origin:center;animation:blink 5s ease-in-out infinite}
+@keyframes blink{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.12)}}
+.ed-bub{animation:bob 3.2s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
+.ed-smoke{animation:smoke 4s ease-in-out infinite}@keyframes smoke{0%,100%{opacity:.35}50%{opacity:.85}}
+.ed-waves{animation:smoke 2.4s ease-in-out infinite}
+.ed-pomo{animation:pomo 6s linear infinite}@keyframes pomo{from{stroke-dashoffset:69.1}to{stroke-dashoffset:0}}
+.ed-chk{stroke-dasharray:16;animation:chk 3s ease-in-out infinite}@keyframes chk{0%,20%{stroke-dashoffset:16}45%,100%{stroke-dashoffset:0}}
+.sec{padding:clamp(56px,9vh,104px) 0}
+.sec.alt{background:var(--porcelain)}
+.sec.dk{background:var(--night);color:var(--txt-d)}
+.sec-h{text-align:center;max-width:720px;margin:0 auto}
+.sec-h h2{font-family:var(--d);font-weight:600;font-size:clamp(28px,3.8vw,46px);line-height:1.06;letter-spacing:-.025em;color:var(--ink);margin-top:12px}
+.sec.dk .sec-h h2{color:#fff}
+.sec-h p{margin-top:12px;font-size:16px;font-weight:300;color:var(--mut)}
+.sec.dk .sec-h p{color:var(--txt-d)}
+.cards{display:grid;grid-template-columns:repeat(var(--n,4),minmax(0,1fr));gap:14px;margin-top:clamp(28px,5vh,48px)}
+.card{background:#fff;border:1px solid var(--line);border-radius:22px;padding:26px 24px;transition:transform .4s var(--ease),box-shadow .4s,border-color .4s}
+.card:hover{transform:translateY(-4px);border-color:rgba(58,158,215,.38);box-shadow:0 18px 40px rgba(42,128,181,.14)}
+.card .ic{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:var(--frost);color:var(--blue-deep)}
+.card .ic svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.card b{display:block;margin-top:16px;font-family:var(--d);font-weight:600;font-size:19px;color:var(--ink);letter-spacing:-.01em}
+.card p{margin-top:6px;font-size:14.5px;font-weight:300;color:var(--char)}
+.steps3{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:clamp(28px,5vh,48px) auto 0;max-width:1000px;counter-reset:s}
+.steps3 li{background:rgba(191,230,248,.05);border:1px solid var(--line-d);border-radius:22px;padding:24px}
+.sec:not(.dk) .steps3 li{background:#fff;border-color:var(--line)}
+.steps3 li::before{counter-increment:s;content:"0" counter(s);font-family:var(--d);font-weight:600;font-size:12px;letter-spacing:.2em;color:var(--ice)}
+.sec:not(.dk) .steps3 li::before{color:var(--blue-deep)}
+.steps3 b{display:block;margin-top:10px;font-family:var(--d);font-weight:600;font-size:19px;color:#fff}
+.sec:not(.dk) .steps3 b{color:var(--ink)}
+.steps3 span{display:block;margin-top:4px;font-size:14.5px;font-weight:300}
+.day3{list-style:none;max-width:760px;margin:clamp(28px,5vh,44px) auto 0;border-left:1px solid var(--line);padding-left:28px}
+.day3 li{position:relative;padding:4px 0 26px}
+.day3 li::before{content:"";position:absolute;left:-34px;top:9px;width:11px;height:11px;border-radius:50%;background:#fff;border:2px solid var(--blue)}
+.day3 time{font-family:var(--d);font-weight:600;font-size:13px;letter-spacing:.14em;color:var(--blue-deep)}
+.day3 b{display:block;margin-top:2px;font-family:var(--d);font-weight:600;font-size:19px;color:var(--ink)}
+.day3 span{display:block;font-size:15px;font-weight:300}
+.note-s{margin-top:4px;text-align:center;font-size:12.5px;color:var(--mut)}
+.cta{position:relative;overflow:hidden;border-radius:32px;padding:clamp(32px,6vh,64px) clamp(24px,5vw,64px);background:radial-gradient(circle at 12% 0%,rgba(58,158,215,.3),transparent 50%),radial-gradient(circle at 90% 100%,rgba(41,171,226,.16),transparent 45%),#0C1B26;border:1px solid var(--line-d);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px 40px;align-items:center;color:var(--txt-d)}
+.cta h2{font-family:var(--d);font-weight:600;font-size:clamp(26px,3.4vw,40px);line-height:1.08;letter-spacing:-.02em;color:#fff}
+.cta p{margin-top:8px;font-size:15px}
+.cta .price{font-family:var(--d);font-weight:500;font-size:clamp(36px,4.6vw,56px);line-height:1;letter-spacing:-.03em;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;margin-top:14px}
+.disclaimer{max-width:760px;margin:clamp(22px,4vh,36px) auto 0;padding:16px 20px;border-radius:16px;background:var(--frost);border:1px solid #D2E8F5;font-size:14px;color:var(--char)}
+.disclaimer b{color:var(--ink)}
+/* forms */
+.lead{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,5vw,64px);align-items:start}
+.lead h2{font-family:var(--d);font-weight:600;font-size:clamp(28px,3.6vw,44px);line-height:1.06;letter-spacing:-.025em;color:var(--ink);margin-top:12px}
+.lead .side p{margin-top:12px;font-size:15.5px;font-weight:300;max-width:420px}
+.lead .side ul{list-style:none;margin-top:18px}
+.lead .side li{position:relative;padding:8px 0 8px 22px;font-size:14.5px;border-bottom:1px solid var(--line)}
+.lead .side li::before{content:"";position:absolute;left:0;top:50%;width:8px;height:8px;margin-top:-4px;border-radius:50%;background:var(--mint)}
+.fcard{background:#fff;border:1px solid var(--line);border-radius:26px;padding:clamp(22px,3vw,34px);box-shadow:0 24px 60px rgba(18,34,43,.08)}
+.fld{margin-top:14px}.fld:first-child{margin-top:0}
+.fld label{display:block;font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--ink);margin-bottom:7px}
+.fld label small{font-weight:400;letter-spacing:.04em;text-transform:none;color:var(--mut)}
+.fld input,.fld select,.fld textarea{width:100%;padding:13px 16px;border-radius:14px;border:1.5px solid var(--line);background:var(--porcelain);font-size:15px;color:var(--ink);transition:border-color .2s,background .2s}
+.fld textarea{min-height:110px;resize:vertical;line-height:1.5}
+.fld input:focus,.fld select:focus,.fld textarea:focus{outline:none;border-color:var(--blue);background:#fff}
+.fld [aria-invalid="true"]{border-color:#C0392B;background:#FDF3F2}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.row2 .fld{margin-top:14px}
+.chk{display:flex;gap:10px;align-items:flex-start;margin-top:14px;font-size:13.5px;cursor:pointer}
+.chk input{margin-top:3px;width:17px;height:17px;accent-color:var(--blue-deep);flex:none}
+.chk a{color:var(--blue-deep);text-decoration:underline;text-underline-offset:3px}
+.fcard .btn{width:100%;margin-top:18px;padding:17px}
+.fmsg{margin-top:12px;font-size:13.5px;color:var(--mut);min-height:1.4em}
+.fmsg.err{color:#C0392B}
+.fdone{display:none;text-align:center;padding:30px 0 10px}
+.fdone .tick{width:64px;height:64px;margin:0 auto 14px;border-radius:50%;display:grid;place-items:center;background:var(--frost)}
+.fdone .tick svg{width:30px;height:30px;fill:none;stroke:var(--blue-deep);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:30;stroke-dashoffset:30;animation:tick .7s .2s ease forwards}
+@keyframes tick{to{stroke-dashoffset:0}}
+.fdone b{display:block;font-family:var(--d);font-weight:600;font-size:24px;color:var(--ink)}
+.fdone p{margin-top:6px;color:var(--mut)}
+.fcard.sent form{display:none}.fcard.sent .fdone{display:block}
+@media(max-width:900px){.hero2-grid,.lead{grid-template-columns:1fr}.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.steps3{grid-template-columns:1fr}.cta{grid-template-columns:1fr}}
+@media(max-width:560px){.cards{grid-template-columns:1fr}.row2{grid-template-columns:1fr}.row2 .fld+.fld{margin-top:14px}}
+
+.cm-perks{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:clamp(28px,5vh,44px);max-width:980px;margin-left:auto;margin-right:auto}
+.cm-perks li{display:flex;gap:14px;align-items:flex-start;padding:22px 22px;border-radius:20px;background:rgba(191,230,248,.05);border:1px solid var(--line-d)}
+.cm-perks .dot{flex:none;width:10px;height:10px;margin-top:7px;border-radius:50%;background:var(--mint);box-shadow:0 0 12px rgba(93,202,165,.8)}
+.cm-perks b{display:block;font-family:var(--d);font-weight:600;font-size:18px;color:#fff}
+.cm-perks span{display:block;margin-top:3px;font-size:14.5px;font-weight:300;color:var(--txt-d)}
+@media(max-width:640px){.cm-perks{grid-template-columns:1fr}}
+.statement2{margin-top:clamp(28px,5vh,44px);text-align:center;font-family:var(--d);font-weight:500;font-size:clamp(22px,2.8vw,34px);letter-spacing:-.015em;color:#fff}
+.statement2 span{color:var(--ice)}
+.num4{counter-reset:n}
+.num4 .card{position:relative}
+.num4 .card::before{counter-increment:n;content:"0" counter(n);position:absolute;top:22px;right:22px;font-family:var(--d);font-weight:600;font-size:12px;letter-spacing:.2em;color:var(--blue-deep)}
+.channels{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.channels a{display:inline-flex;align-items:center;gap:8px;padding:9px 14px;border-radius:999px;border:1px solid var(--line);background:#fff;font-size:13.5px;font-weight:500;color:var(--ink);transition:border-color .25s,transform .25s var(--ease)}
+.channels a:hover{border-color:var(--blue);transform:translateY(-1px)}
+.channels svg{width:15px;height:15px;fill:var(--blue-deep)}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<nav class="gnav" aria-label="Main">
+  <div class="wrap gnav-inner">
+    <a class="logo" href="/" aria-label="FROST Active home"><img src="/images/frost-wordmark.png" width="520" height="104" alt="FROST"></a>
+    <div class="gnav-links"><a href="/how">FROST Aura</a><a href="/how#editions">Editions</a><a href="/teams">For Teams</a><a href="/science">Science</a><a href="https://habit.frostactive.com/" target="_blank" rel="noopener">Web App</a></div>
+    <div class="gnav-right">
+      <a class="gnav-cta" href="/prebook">Pre-book</a>
+      <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="mnav" aria-label="Open menu"><span></span></button>
+    </div>
+  </div>
+  <div class="mnav" id="mnav"><ul><li><a href="/how">FROST Aura</a></li><li><a href="/how#editions">Editions</a></li><li><a href="/teams">For Teams</a></li><li><a href="/science">The Science</a></li><li><a href="/waterintakecalculator">Water Intake Calculator</a></li><li><a href="https://habit.frostactive.com/" target="_blank" rel="noopener">Web App</a></li><li><a href="/contact">Contact</a></li></ul></div>
+</nav>
+<main id="main">
+<section class="hero2">
+  <div class="wrap hero2-grid">
+    <div>
+      <div class="eyebrow reveal">FROST Community Beta</div>
+      <h1 class="reveal">Feel the power <span class="grad">of FROST.</span></h1>
+      <p class="lede reveal">Help shape the next generation of everyday wellbeing: close to the product, the team and the decisions behind it.</p>
+      <div class="btns reveal"><a class="btn btn-ice" href="#join">Join the beta</a><a class="arrow" href="mailto:info@frostactive.com?subject=FROST%20Community%20Beta" style="color:#fff">Write to us</a></div>
+    </div>
+    <figure class="hero-pic reveal"><img src="/images/cm-hero.webp" srcset="/images/cm-hero-640.webp 640w, /images/cm-hero.webp 1056w" sizes="(max-width:900px) 92vw, 46vw" width="1056" height="704" alt="A group of people sharing a moment of hydration and calm" fetchpriority="high"></figure>
+  </div>
+</section>
+<section class="sec alt">
+  <div class="wrap">
+    <div class="sec-h reveal"><div class="eyebrow reveal">For the first circle</div><h2>Be part of what <span class="grad-ink">comes next.</span></h2></div>
+    <div class="cards num4">
+      <div class="card reveal"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3.5c3.6 4.3 5.8 7.6 5.8 10.4a5.8 5.8 0 0 1-11.6 0c0-2.8 2.2-6.1 5.8-10.4z"/></svg></span><b>Early dock access</b><p>Experience FROST Aura before it reaches the wider public.</p></div>
+      <div class="card reveal"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="8" cy="9" r="3"/><circle cx="16.5" cy="10" r="2.5"/><path d="M2.5 19c.8-3 3-4.5 5.5-4.5s4.7 1.5 5.5 4.5"/><path d="M14 15.2c.8-.5 1.6-.7 2.5-.7 2 0 3.6 1.2 4.3 3.5"/></svg></span><b>Direct product feedback</b><p>Share what works, what feels off, and what you want to use next.</p></div>
+      <div class="card reveal"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3.5" y="8.5" width="17" height="12" rx="2"/><path d="M3.5 12.5h17M12 8.5v12"/><path d="M12 8.5c-1.5-3-5-3.5-5-1.2 0 1.2 2 1.2 5 1.2zM12 8.5c1.5-3 5-3.5 5-1.2 0 1.2-2 1.2-5 1.2z"/></svg></span><b>Beta recognition</b><p>Receive a founding-place acknowledgement and an early supporter perk.</p></div>
+      <div class="card reveal"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2"/><path d="M10 2h4"/></svg></span><b>Co-create with us</b><p>Build the habits and features alongside engineers and designers.</p></div>
+    </div>
+  </div>
+</section>
+<section class="sec dk">
+  <div class="wrap">
+    <div class="sec-h reveal"><div class="eyebrow reveal">Community perks</div><h2>Closer than <span class="grad">an audience.</span></h2></div>
+    <ul class="cm-perks reveal">
+      <li><i class="dot"></i><div><b>Private groups</b><span>Access to Discord or WhatsApp spaces for beta members.</span></div></li>
+      <li><i class="dot"></i><div><b>Behind the scenes</b><span>Early prototypes, process updates and honest product stories.</span></div></li>
+      <li><i class="dot"></i><div><b>Launch rewards</b><span>Merch and pre-launch perks reserved for participating supporters.</span></div></li>
+      <li><i class="dot"></i><div><b>Priority access</b><span>First looks at future features and new FROST experiences.</span></div></li>
+    </ul>
+    <p class="statement2 reveal">We don&rsquo;t build for users. <span>We build with them.</span></p>
+  </div>
+</section>
+<section class="sec alt" id="join">
+  <div class="wrap lead">
+    <div class="side">
+      <div class="eyebrow reveal">Join the beta</div>
+      <h2 class="reveal">Take a seat in <span class="grad-ink">the first circle.</span></h2>
+      <p class="reveal">Tell us a little about you and how you&rsquo;d like to stay in touch. We&rsquo;ll send an invite to the beta group.</p>
+      <div class="channels reveal" aria-label="FROST on social media"><a href="https://www.instagram.com/frost_active" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 8.2a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zM17.3 5.5a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zM12 2.2c-2.7 0-3 0-4 .1C4.6 2.4 2.5 4.5 2.3 8c0 1-.1 1.3-.1 4s0 3 .1 4c.2 3.5 2.3 5.6 5.8 5.8 1 0 1.3.1 4 .1s3 0 4-.1c3.5-.2 5.6-2.3 5.8-5.8 0-1 .1-1.3.1-4s0-3-.1-4C21.7 4.5 19.6 2.4 16 2.3c-1 0-1.3-.1-4-.1zm0 1.8c2.6 0 2.9 0 4 .1 2.5.1 3.8 1.4 3.9 3.9.1 1 .1 1.4.1 4s0 2.9-.1 4c-.1 2.5-1.4 3.8-3.9 3.9-1 .1-1.4.1-4 .1s-2.9 0-4-.1c-2.5-.1-3.8-1.4-3.9-3.9-.1-1-.1-1.4-.1-4s0-2.9.1-4C4.2 5.5 5.5 4.2 8 4.1c1-.1 1.4-.1 4-.1z"/></svg>Instagram</a><a href="https://www.linkedin.com/company/frost-active/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.1c.5-1 1.8-2 3.7-2 4 0 4.7 2.6 4.7 6V21h-4v-5.2c0-1.2 0-2.8-1.7-2.8s-2 1.3-2 2.7V21h-4z"/></svg>LinkedIn</a><a href="https://www.youtube.com/@Frost_active" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.7 15.1V8.9l5.8 3.1z"/></svg>YouTube</a><a href="https://x.com/frostactive_07" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M17.8 3h3.1l-6.8 7.7L22 21h-6.2l-4.9-6.4L5.3 21H2.2l7.3-8.3L1.9 3h6.4l4.4 5.8zm-1.1 16.2h1.7L7.4 4.7H5.6z"/></svg>X</a><a href="https://www.facebook.com/share/16Q37LVMTM/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M14 8.5V6.8c0-.8.5-1.3 1.3-1.3H17V2.3h-2.6C11.6 2.3 10.5 4 10.5 6.5v2H8v3.3h2.5v9.9H14v-9.9h2.6l.4-3.3z"/></svg>Facebook</a><a href="https://discordapp.com/users/1381888153929121844" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M19.6 5.3A17 17 0 0 0 15.4 4l-.5 1a15.6 15.6 0 0 0-5.8 0l-.5-1a17 17 0 0 0-4.2 1.3C1.8 9.3 1.1 13.2 1.4 17a17 17 0 0 0 5.2 2.6l1.1-1.7c-.6-.2-1.2-.5-1.7-.8l.4-.3a12 12 0 0 0 11.2 0l.4.3c-.5.3-1.1.6-1.7.8l1.1 1.7a17 17 0 0 0 5.2-2.6c.4-4.4-.6-8.3-3-11.7zM8.7 14.7c-1 0-1.9-1-1.9-2.2s.8-2.2 1.9-2.2 1.9 1 1.9 2.2-.8 2.2-1.9 2.2zm6.6 0c-1 0-1.9-1-1.9-2.2s.8-2.2 1.9-2.2 1.9 1 1.9 2.2-.8 2.2-1.9 2.2z"/></svg>Discord</a></div>
+    </div>
+    <div class="fcard reveal">
+      <form id="betaForm" novalidate>
+        <div class="row2" style="margin-top:0"><div class="fld" style="margin-top:0"><label for="bName">Name</label><input id="bName" autocomplete="name" required></div>
+        <div class="fld" style="margin-top:0"><label for="bEmail">Email</label><input id="bEmail" type="email" autocomplete="email" required></div></div>
+        <div class="row2"><div class="fld"><label for="bCity">City</label><input id="bCity" autocomplete="address-level2"></div>
+        <div class="fld"><label for="bVia">Join us on</label><select id="bVia"><option>WhatsApp</option><option>Discord</option><option>Email updates</option></select></div></div>
+        <div class="row2"><div class="fld"><label for="bPhone">Mobile <small>(for WhatsApp)</small></label><input id="bPhone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+91"></div>
+        <div class="fld"><label for="bHabit">Habit you care most about</label><select id="bHabit"><option>Hydration</option><option>Focus</option><option>Movement</option><option>Eye breaks</option><option>Medication</option><option>Meditation</option><option>Something else</option></select></div></div>
+        <label class="chk"><input type="checkbox" class="agree"><span>I agree to the <a href="/privacy">Privacy policy</a>.</span></label>
+        <button class="btn btn-ink" type="submit">Join the beta</button>
+        <p class="fmsg" aria-live="polite"></p>
+      </form>
+      <div class="fdone" aria-live="polite"><div class="tick"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.3 4.3L19 7"/></svg></div><b>Welcome to the first circle.</b><p>We&rsquo;ll be in touch with your invite.</p></div>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a href="/" aria-label="FROST Active home"><img src="/images/frost-wordmark.png" width="520" height="104" alt="FROST"></a>
+        <p>A Crowdiego Labs Pvt Ltd venture &middot; DPIIT-recognised startup, Bengaluru</p>
+        <a class="mail" href="mailto:info@frostactive.com">info@frostactive.com</a>
+        <div class="social"><a href="https://www.instagram.com/frost_active" target="_blank" rel="noopener" aria-label="FROST Active on Instagram"><svg viewBox="0 0 24 24"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 8.2a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zM17.3 5.5a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zM12 2.2c-2.7 0-3 0-4 .1C4.6 2.4 2.5 4.5 2.3 8c0 1-.1 1.3-.1 4s0 3 .1 4c.2 3.5 2.3 5.6 5.8 5.8 1 0 1.3.1 4 .1s3 0 4-.1c3.5-.2 5.6-2.3 5.8-5.8 0-1 .1-1.3.1-4s0-3-.1-4C21.7 4.5 19.6 2.4 16 2.3c-1 0-1.3-.1-4-.1zm0 1.8c2.6 0 2.9 0 4 .1 2.5.1 3.8 1.4 3.9 3.9.1 1 .1 1.4.1 4s0 2.9-.1 4c-.1 2.5-1.4 3.8-3.9 3.9-1 .1-1.4.1-4 .1s-2.9 0-4-.1c-2.5-.1-3.8-1.4-3.9-3.9-.1-1-.1-1.4-.1-4s0-2.9.1-4C4.2 5.5 5.5 4.2 8 4.1c1-.1 1.4-.1 4-.1z"/></svg></a><a href="https://www.linkedin.com/company/frost-active/" target="_blank" rel="noopener" aria-label="FROST Active on LinkedIn"><svg viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.1c.5-1 1.8-2 3.7-2 4 0 4.7 2.6 4.7 6V21h-4v-5.2c0-1.2 0-2.8-1.7-2.8s-2 1.3-2 2.7V21h-4z"/></svg></a><a href="https://www.youtube.com/@Frost_active" target="_blank" rel="noopener" aria-label="FROST Active on YouTube"><svg viewBox="0 0 24 24"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.7 15.1V8.9l5.8 3.1z"/></svg></a><a href="https://x.com/frostactive_07" target="_blank" rel="noopener" aria-label="FROST Active on X"><svg viewBox="0 0 24 24"><path d="M17.8 3h3.1l-6.8 7.7L22 21h-6.2l-4.9-6.4L5.3 21H2.2l7.3-8.3L1.9 3h6.4l4.4 5.8zm-1.1 16.2h1.7L7.4 4.7H5.6z"/></svg></a></div>
+      </div>
+      <div class="foot-links">
+        <div><h4>Product</h4><ul><li><a href="/how">FROST Aura</a></li><li><a href="/science">The Science</a></li><li><a href="/gallery">Gallery</a></li><li><a href="/waterintakecalculator">Water Intake Calculator</a></li><li><a href="https://habit.frostactive.com/" target="_blank" rel="noopener">Web App</a></li></ul></div>
+        <div><h4>Editions</h4><ul><li><a href="/teams">Corporates &amp; Teams</a></li><li><a href="/editions/students">Students</a></li><li><a href="/editions/seekers">Spiritual Seekers</a></li><li><a href="/editions/patients">Patients</a></li></ul></div>
+        <div><h4>Company</h4><ul><li><a href="/about">About</a></li><li><a href="/community">Community</a></li><li><a href="/contact">Contact</a></li><li><a href="/prebook">Pre-book</a></li></ul></div>
+        <div><h4>Legal</h4><ul><li><a href="/privacy">Privacy</a></li><li><a href="/terms">Terms</a></li><li><a href="/refund">Refunds</a></li><li><a href="/shipping">Shipping</a></li></ul></div>
+      </div>
+    </div>
+    <div class="foot-base"><div>&copy; <span id="year">2026</span> Crowdiego Labs Pvt Ltd &middot; Designed and engineered in Bengaluru, India</div><div class="tagline">DREAM &middot; DEVELOP &middot; DISRUPT</div></div>
+  </div>
+</footer>
+<script>
+(function(){
+  var menuBtn = document.getElementById('menuBtn'), mnav = document.getElementById('mnav');
+  menuBtn.addEventListener('click', function(){
+    var open = !mnav.classList.contains('open');
+    mnav.classList.toggle('open', open);
+    menuBtn.setAttribute('aria-expanded', String(open));
+    menuBtn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+  });
+  var els = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function(es){ es.forEach(function(e){ if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }); }, {rootMargin: '0px 0px -8% 0px'});
+    els.forEach(function(el){ io.observe(el); });
+  } else els.forEach(function(el){ el.classList.add('in'); });
+  /* table of contents: highlight the section in view */
+  var toc = document.querySelectorAll('.toc a');
+  if (toc.length && 'IntersectionObserver' in window) {
+    var map = {};
+    toc.forEach(function(a){ map[a.getAttribute('href').slice(1)] = a; });
+    var so = new IntersectionObserver(function(es){ es.forEach(function(e){ if (e.isIntersecting) { toc.forEach(function(a){ a.classList.remove('on'); }); if (map[e.target.id]) map[e.target.id].classList.add('on'); } }); }, {rootMargin: '-30% 0px -60% 0px'});
+    document.querySelectorAll('.prose section[id]').forEach(function(sct){ so.observe(sct); });
+  }
+  var y = document.getElementById('year'); if (y) y.textContent = String(new Date().getFullYear());
+})();
+
+/* Shared lead form: validates, then posts email + a one-line summary to the master Google Sheet,
+   and every field to a dedicated sheet when the page passes one (opts.sheet; Teams uses the team-leads sheet). */
+function frostForm(opts){
+  var MASTER = 'https://script.google.com/macros/s/AKfycbxqXNa5d1oYF9yiHJpsxtv6sdtV0KsdGUSg_2oSe--dHl4YIe7tPCYHZzeBsIojmqXt/exec';
+  var TEAM_SHEET_ENDPOINT = opts.sheet || '';
+  var f = document.getElementById(opts.form), card = f.closest('.fcard'), msg = card.querySelector('.fmsg'), btn = f.querySelector('button[type=submit]');
+  function setMsg(t, c){ msg.textContent = t; msg.className = 'fmsg' + (c ? ' ' + c : ''); }
+  f.addEventListener('input', function(e){ if (e.target.getAttribute('aria-invalid')) { e.target.removeAttribute('aria-invalid'); setMsg('', ''); } });
+  f.addEventListener('submit', function(ev){
+    ev.preventDefault();
+    var vals = {};
+    for (var i = 0; i < opts.fields.length; i++) {
+      var d = opts.fields[i], el = document.getElementById(d.id), v = (el.value || '').trim();
+      var bad = (d.req && !v) || (d.type === 'email' && v && !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v)) || (d.type === 'tel' && v && (v.replace(/\D/g, '').length < 10 || v.replace(/\D/g, '').length > 13));
+      if (bad) { el.setAttribute('aria-invalid', 'true'); el.focus(); setMsg(d.err, 'err'); return; }
+      vals[d.key] = v;
+    }
+    var agree = f.querySelector('.agree');
+    if (agree && !agree.checked) { agree.focus(); setMsg('Please agree to the Privacy policy.', 'err'); return; }
+    if (typeof fetch !== 'function') { setMsg('Please email info@frostactive.com.', 'err'); return; }
+    var source = opts.source + ' | ' + opts.fields.filter(function(d){ return d.key !== 'email'; }).map(function(d){ return vals[d.key] || '-'; }).join(' | ');
+    var data = {};
+    Object.keys(vals).forEach(function(key){ data[key] = vals[key]; });
+    data.privacyAccepted = agree && agree.checked ? 'yes' : 'no';
+    data.page = opts.form;
+    var encode = function(values){ return Object.keys(values).map(function(key){ return encodeURIComponent(key) + '=' + encodeURIComponent(values[key]); }).join('&'); };
+    btn.disabled = true; setMsg('Sending…', '');
+    var posts = [fetch(MASTER, {method: 'POST', mode: 'no-cors', headers: {'Content-Type': 'application/x-www-form-urlencoded'},
+      body: encode({email: vals.email, source: source.slice(0, 1800)})})];
+    if (TEAM_SHEET_ENDPOINT) posts.push(fetch(TEAM_SHEET_ENDPOINT, {method: 'POST', mode: 'no-cors', headers: {'Content-Type': 'application/x-www-form-urlencoded'}, body: encode(data)}));
+    Promise.all(posts)
+      .then(function(){ card.classList.add('sent'); var d = card.querySelector('.fdone'); d.setAttribute('tabindex', '-1'); d.focus(); if (window.gtag) window.gtag('event', 'generate_lead', {form: opts.form}); })
+      .catch(function(){ btn.disabled = false; setMsg('Something went wrong. Please try again, or email info@frostactive.com.', 'err'); });
+  });
+}
+
+frostForm({form: 'betaForm', source: 'Community beta', fields: [
+  {id: 'bName', key: 'name', req: true, err: 'Please enter your name.'},
+  {id: 'bEmail', key: 'email', req: true, type: 'email', err: 'Please enter a valid email address.'},
+  {id: 'bCity', key: 'city'}, {id: 'bVia', key: 'channel'},
+  {id: 'bPhone', key: 'phone', type: 'tel', err: 'Please enter a valid mobile number, or leave it empty.'},
+  {id: 'bHabit', key: 'habit'}]});
+(function(){
+  var via = document.getElementById('bVia'), ph = document.getElementById('bPhone');
+  function sync(){ var need = via.value === 'WhatsApp'; ph.required = need; ph.closest('.fld').style.display = need ? '' : 'none'; }
+  via.addEventListener('change', sync); sync();
+  /* WhatsApp needs a number */
+  document.getElementById('betaForm').addEventListener('submit', function(e){
+    if (via.value === 'WhatsApp' && !ph.value.trim()) { e.stopImmediatePropagation(); e.preventDefault(); ph.setAttribute('aria-invalid', 'true'); ph.focus(); var m = this.closest('.fcard').querySelector('.fmsg'); m.textContent = 'Please add your mobile number for WhatsApp.'; m.className = 'fmsg err'; }
+  }, true);
+})();
+</script>
+<div class="consent" id="consent" role="region" aria-label="Cookie consent" hidden>
+  <p>We use analytics cookies to understand how this page is used. <a href="/privacy">Privacy policy</a></p>
+  <div class="consent-btns"><button type="button" class="consent-no" id="consentNo">Decline</button><button type="button" class="consent-yes" id="consentYes">Accept</button></div>
+</div>
+<script>
+/* Consent-gated Google Analytics 4. Uses the same "cookiesAccepted" key as the main frostactive.com site. */
+(function(){
+  var GA_ID = 'G-99JHLLHHSR';
+  var box = document.getElementById('consent');
+  function store(k, v){ try { localStorage.setItem(k, v); } catch (e) {} }
+  function read(k){ try { return localStorage.getItem(k); } catch (e) { return null; } }
+  function loadGA(){
+    if (window.gtag) return;
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function(){ window.dataLayer.push(arguments); };
+    window.gtag('js', new Date());
+    window.gtag('config', GA_ID, {anonymize_ip: true});
+    var sc = document.createElement('script'); sc.async = true; sc.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;
+    document.head.appendChild(sc);
+  }
+  if (read('cookiesAccepted')) { loadGA(); return; }
+  if (read('cookiesDeclined')) return;
+  box.hidden = false;
+  requestAnimationFrame(function(){ box.classList.add('in'); });
+  function close(){ box.classList.remove('in'); setTimeout(function(){ box.hidden = true; }, 350); }
+  document.getElementById('consentYes').addEventListener('click', function(){ store('cookiesAccepted', 'true'); close(); loadGA(); });
+  document.getElementById('consentNo').addEventListener('click', function(){ store('cookiesDeclined', 'true'); close(); });
+})();
+</script>
+
+</body>
+</html>

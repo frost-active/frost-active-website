@@ -16,8 +16,118 @@
     ],
     "rewrites": [
       {
+        "source": "/how",
+        "destination": "/how.html"
+      },
+      {
+        "source": "/prebook",
+        "destination": "/prebook.html"
+      },
+      {
+        "source": "/shipping",
+        "destination": "/shipping.html"
+      },
+      {
+        "source": "/refund",
+        "destination": "/refund.html"
+      },
+      {
+        "source": "/terms",
+        "destination": "/terms.html"
+      },
+      {
+        "source": "/privacy",
+        "destination": "/privacy.html"
+      },
+      {
+        "source": "/teams",
+        "destination": "/teams.html"
+      },
+      {
+        "source": "/science",
+        "destination": "/science.html"
+      },
+      {
+        "source": "/gallery",
+        "destination": "/gallery.html"
+      },
+      {
+        "source": "/contact",
+        "destination": "/contact.html"
+      },
+      {
+        "source": "/editions/students",
+        "destination": "/editions/students.html"
+      },
+      {
+        "source": "/editions/seekers",
+        "destination": "/editions/seekers.html"
+      },
+      {
+        "source": "/editions/patients",
+        "destination": "/editions/patients.html"
+      },
+      {
+        "source": "/about",
+        "destination": "/about.html"
+      },
+      {
+        "source": "/community",
+        "destination": "/community.html"
+      },
+      {
+        "source": "/waterintakecalculator",
+        "destination": "/waterintakecalculator.html"
+      },
+      {
         "source": "**",
         "destination": "/index.html"
+      }
+    ],
+    "redirects": [
+      {
+        "source": "/reserve",
+        "destination": "/prebook",
+        "type": 301
+      },
+      {
+        "source": "/order",
+        "destination": "/prebook",
+        "type": 301
+      },
+      {
+        "source": "/prelaunch",
+        "destination": "/prebook",
+        "type": 301
+      }
+    ],
+    "headers": [
+      {
+        "source": "/models/**",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "public, max-age=604800"
+          }
+        ]
+      },
+      {
+        "source": "/video/**",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "public, max-age=604800"
+          }
+        ]
+      },
+      {
+        "source": "/js/**",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "public, max-age=604800"
+          }
+        ]
       }
     ]
   }

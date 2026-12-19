@@ -891,8 +891,8 @@ export default function WaterIntakeCalculator() {
               </svg>
               Calculate My Water Intake
             </button>
-            <a href="https://www.indiegogo.com/en/projects/frostactive-38748367/stay-hydrated-focused-balanced-meet-frost-aura" className="wic-btn-calc-sub">
-              Join Early Access
+            <a href="/prebook" className="wic-btn-calc-sub">
+              Pre-book FROST Aura
             </a>
           </div>
 
